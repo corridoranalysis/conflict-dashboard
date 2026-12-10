@@ -1,1 +1,233 @@
-{"updated":null,"items":[]}
+{
+ "updated": "2026-12-10T02:26:20.839839+00:00",
+ "items": [
+  {
+   "t": "2026-12-10T02:05:53+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukraine, US and Europe weigh peace talks with Russia",
+   "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-10T02:00:56+00:00",
+   "s": "Al Jazeera",
+   "h": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-10T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Rubio says economic pressure against Iran will continue",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T23:29:12+00:00",
+   "s": "The Guardian",
+   "h": "Colombia president says his helicopter targeted in drone attack",
+   "u": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-09T22:26:58+00:00",
+   "s": "Al Jazeera",
+   "h": "One killed in drone attack that Colombian president says targeted him",
+   "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-09T22:21:04+00:00",
+   "s": "The Guardian",
+   "h": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+   "u": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+   "c": [
+    "hti"
+   ]
+  },
+  {
+   "t": "2026-12-09T22:10:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Haiti gang violence drives families from their homes in Carrefour",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+   "c": [
+    "hti"
+   ]
+  },
+  {
+   "t": "2026-12-09T20:02:41+00:00",
+   "s": "Al Jazeera",
+   "h": "US House passes stopgap funding bill as government shutdown looms",
+   "u": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T19:36:54+00:00",
+   "s": "The Guardian",
+   "h": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T19:25:51+00:00",
+   "s": "BBC World",
+   "h": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-09T19:00:14+00:00",
+   "s": "The Guardian",
+   "h": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+   "u": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-09T17:10:54+00:00",
+   "s": "The Guardian",
+   "h": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+   "u": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-09T14:31:00+00:00",
+   "s": "DW",
+   "h": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+   "u": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "mmr"
+   ]
+  },
+  {
+   "t": "2026-12-09T12:49:43+00:00",
+   "s": "BBC World",
+   "h": "Iran in public shutdown over flu outbreak and gas shortages",
+   "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T12:32:30+00:00",
+   "s": "The Guardian",
+   "h": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+   "u": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T11:45:11+00:00",
+   "s": "The Guardian",
+   "h": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+   "u": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-09T11:00:38+00:00",
+   "s": "The Guardian",
+   "h": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+   "u": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-09T11:00:37+00:00",
+   "s": "The Guardian",
+   "h": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+   "u": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+   "c": [
+    "sdn",
+    "som"
+   ]
+  },
+  {
+   "t": "2026-12-09T10:33:42+00:00",
+   "s": "BBC World",
+   "h": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-09T09:31:05+00:00",
+   "s": "BBC World",
+   "h": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "u": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-09T04:21:00+00:00",
+   "s": "DW",
+   "h": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+   "u": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-08T16:20:00+00:00",
+   "s": "DW",
+   "h": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+   "u": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-08T12:18:11+00:00",
+   "s": "BBC World",
+   "h": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-06T09:43:22+00:00",
+   "s": "The Guardian",
+   "h": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "u": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+   "c": [
+    "pak"
+   ]
+  },
+  {
+   "t": "2026-12-06T07:00:49+00:00",
+   "s": "The Guardian",
+   "h": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+   "u": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+   "c": [
+    "mmr"
+   ]
+  }
+ ]
+}
