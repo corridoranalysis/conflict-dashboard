@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-10T02:51:41.946579+00:00",
+ "updated": "2026-12-10T05:29:20.744846+00:00",
  "items": [
+  {
+   "t": "2026-12-10T05:03:17+00:00",
+   "s": "Al Jazeera",
+   "h": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-10T05:00:18+00:00",
+   "s": "The Guardian",
+   "h": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+   "u": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-10T04:08:43+00:00",
+   "s": "Al Jazeera",
+   "h": "Colombia’s president says drone missed him but killed a woman",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-10T04:07:08+00:00",
+   "s": "Al Jazeera",
+   "h": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+   "u": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-10T04:04:00+00:00",
+   "s": "DW",
+   "h": "Colombia president says he was targeted by drone strike",
+   "u": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-10T03:42:56+00:00",
+   "s": "Al Jazeera",
+   "h": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
   {
    "t": "2026-12-10T02:05:53+00:00",
    "s": "Al Jazeera",
@@ -40,7 +94,7 @@
   {
    "t": "2026-12-09T22:26:58+00:00",
    "s": "Al Jazeera",
-   "h": "One killed in drone attack that Colombian president says targeted him",
+   "h": "Colombia’s president says drone attack targeting his helicopter killed one",
    "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
    "c": [
     "col"
