@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch public RSS/Atom feeds, keep conflict-related headlines, write news.json.
 Standard library only. Edit FEEDS and TOPICS below to tune what is tracked."""
-import html, json, os, re, sys, urllib.request
+import gzip, html, json, os, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -40,6 +40,19 @@ ACTION = re.compile(r"\b(strikes?|airstrikes?|attacks?|killed|kills?|dead|deaths
 KEEP_DAYS, MAX_ITEMS = 7, 200
 UA = {"User-Agent": "conflict-dashboard/1.0 (+RSS reader)"}
 
+BROWSER = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml, text/xml, application/json;q=0.9, */*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Accept-Encoding": "identity",
+}
+
+def fetch(url):
+    """Download a URL like a browser would; unpack gzip and strip any BOM/whitespace."""
+    data = urllib.request.urlopen(urllib.request.Request(url, headers=BROWSER), timeout=25).read()
+    if data[:2] == b"\x1f\x8b": data = gzip.decompress(data)
+    return data.lstrip(b"\xef\xbb\xbf \r\n\t")
+
 def strip(tag): return tag.split("}")[-1]
 
 def parse_date(s):
@@ -75,7 +88,7 @@ def main():
     found = dict(old)
     for src, url in FEEDS.items():
         try:
-            data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
+            data = fetch(url)
             n = 0
             for e in entries(data):
                 title = clean(e.get("title")); link = e.get("link", "")
@@ -99,27 +112,41 @@ def main():
     fetch_posts(now)
 
 def fetch_posts(now):
-    """Read the Substack RSS feed named in config.json and write posts.json."""
+    """Read your Substack (RSS, then API, then a relay) and write posts.json."""
     try: cfg = json.load(open("config.json"))
     except Exception: cfg = {}
     base = (cfg.get("substack") or "").rstrip("/")
-    url = os.environ.get("SUBSTACK_FEED") or (base + "/feed" if base.startswith("https://") else "")
-    if not url:
+    override = os.environ.get("SUBSTACK_FEED")
+    if not override and not base.startswith("https://"):
         print("Substack: not configured (set it in config.json)"); return
-    try:
-        data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
-        posts = []
-        for e in entries(data):
-            title = clean(e.get("title")); link = e.get("link", "")
-            if not title or not link: continue
-            desc = clean(e.get("description") or e.get("summary"))
-            d = parse_date(e.get("pubDate") or e.get("published") or e.get("updated")) or now
-            ids = [k for k, rx in TOPICS.items() if rx.search(title + " " + desc)]
-            posts.append({"t": d.isoformat(), "h": title, "u": link, "d": desc[:220], "c": ids})
-        posts.sort(key=lambda x: x["t"], reverse=True)
-        json.dump({"updated": now.isoformat(), "items": posts[:30]}, open("posts.json", "w"), ensure_ascii=False, indent=1)
-        print(f"Substack: wrote {len(posts[:30])} posts")
-    except Exception as ex:
-        print(f"Substack: FAILED ({ex})", file=sys.stderr)
+    posts, errs = [], []
+    def add(title, link, date, desc):
+        if not title or not link: return
+        d = parse_date(date) or now
+        desc = clean(desc)
+        ids = [k for k, rx in TOPICS.items() if rx.search(title + " " + desc)]
+        posts.append({"t": d.isoformat(), "h": clean(title), "u": link, "d": desc[:220], "c": ids})
+    if override: attempts = [("rss", override)]
+    else: attempts = [("rss", base + "/feed"),
+                      ("api", base + "/api/v1/archive?sort=new&limit=15"),
+                      ("relay", "https://api.rss2json.com/v1/api.json?rss_url=" + urllib.parse.quote(base + "/feed", safe=""))]
+    for kind, url in attempts:
+        try:
+            data = fetch(url)
+            if kind == "rss":
+                for e in entries(data): add(e.get("title"), e.get("link", ""), e.get("pubDate") or e.get("published") or e.get("updated"), e.get("description") or e.get("summary"))
+            elif kind == "api":
+                for p in json.loads(data): add(p.get("title"), p.get("canonical_url"), p.get("post_date"), p.get("subtitle") or p.get("description"))
+            else:
+                for p in json.loads(data).get("items", []): add(p.get("title"), p.get("link"), p.get("pubDate"), p.get("description"))
+            if posts:
+                print(f"Substack: {len(posts)} posts via {kind}"); break
+            errs.append(f"{kind}: no posts found")
+        except Exception as ex:
+            errs.append(f"{kind}: {ex}")
+    if not posts:
+        print("Substack: FAILED (" + "; ".join(errs) + ")", file=sys.stderr); return
+    posts.sort(key=lambda x: x["t"], reverse=True)
+    json.dump({"updated": now.isoformat(), "items": posts[:30]}, open("posts.json", "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__": main()
