@@ -1,17 +1,89 @@
 {
- "updated": "2026-12-10T10:54:39.891819+00:00",
+ "updated": "2026-12-10T21:58:06.038962+00:00",
  "items": [
   {
-   "t": "2026-12-10T10:03:45+00:00",
+   "t": "2026-12-10T21:23:28+00:00",
    "s": "Al Jazeera",
-   "h": "Russia strikes another mall in Ukraine",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+   "h": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+   "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-10T20:21:05+00:00",
+   "s": "BBC World",
+   "h": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-10T20:12:28+00:00",
+   "s": "Al Jazeera",
+   "h": "Women in Yemen face growing hardship as war rages on",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-10T19:23:11+00:00",
+   "s": "BBC World",
+   "h": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
    ]
   },
   {
-   "t": "2026-12-10T07:52:24+00:00",
+   "t": "2026-12-10T19:03:48+00:00",
+   "s": "Al Jazeera",
+   "h": "What’s the impact of renewed violence in Somalia?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+   "c": [
+    "som"
+   ]
+  },
+  {
+   "t": "2026-12-10T18:26:24+00:00",
+   "s": "Al Jazeera",
+   "h": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+   "u": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-10T16:23:31+00:00",
+   "s": "The Guardian",
+   "h": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+   "u": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-10T14:00:30+00:00",
+   "s": "The Guardian",
+   "h": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+   "u": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-10T13:44:50+00:00",
+   "s": "BBC World",
+   "h": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-10T12:14:04+00:00",
    "s": "BBC World",
    "h": "Nigeria demands justice after citizen is shot dead by South African police",
    "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
@@ -20,12 +92,21 @@
    ]
   },
   {
-   "t": "2026-12-10T07:27:46+00:00",
-   "s": "BBC World",
-   "h": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "t": "2026-12-10T12:00:27+00:00",
+   "s": "The Guardian",
+   "h": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "u": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
    "c": [
-    "nga"
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-10T10:03:45+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia strikes another mall in Ukraine",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -50,7 +131,7 @@
   {
    "t": "2026-12-10T06:07:39+00:00",
    "s": "BBC World",
-   "h": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "h": "Colombian president says his helicopter was targeted in drone attack that killed woman",
    "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
    "c": [
     "col"
@@ -61,6 +142,15 @@
    "s": "DW",
    "h": "How Russia's war in Ukraine is changing life in Kaliningrad",
    "u": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-10T05:46:00+00:00",
+   "s": "DW",
+   "h": "How Russia's war against Ukraine is changing life in Kaliningrad",
+   "u": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
    "c": [
     "ukr"
    ]
