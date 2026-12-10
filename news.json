@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-10T05:29:20.744846+00:00",
+ "updated": "2026-12-10T10:54:39.891819+00:00",
  "items": [
+  {
+   "t": "2026-12-10T10:03:45+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia strikes another mall in Ukraine",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-10T07:52:24+00:00",
+   "s": "BBC World",
+   "h": "Nigeria demands justice after citizen is shot dead by South African police",
+   "u": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-10T07:27:46+00:00",
+   "s": "BBC World",
+   "h": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-10T07:25:54+00:00",
+   "s": "Al Jazeera",
+   "h": "Storms claim more victims as they batter Gaza’s displaced population",
+   "u": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-10T06:43:48+00:00",
+   "s": "The Guardian",
+   "h": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+   "u": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+   "c": [
+    "irn",
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-10T06:07:39+00:00",
+   "s": "BBC World",
+   "h": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "u": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-10T05:46:00+00:00",
+   "s": "DW",
+   "h": "How Russia's war in Ukraine is changing life in Kaliningrad",
+   "u": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-10T05:03:17+00:00",
    "s": "Al Jazeera",
@@ -71,6 +135,15 @@
    "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
    "c": [
     "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-10T00:28:17+00:00",
+   "s": "BBC World",
+   "h": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+   "u": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "drc"
    ]
   },
   {
