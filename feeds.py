@@ -96,5 +96,30 @@ def main():
         seen.add(key); items.append(it)
     json.dump({"updated": now.isoformat(), "items": items[:MAX_ITEMS]}, open("news.json", "w"), ensure_ascii=False, indent=1)
     print(f"wrote {min(len(items), MAX_ITEMS)} items")
+    fetch_posts(now)
+
+def fetch_posts(now):
+    """Read the Substack RSS feed named in config.json and write posts.json."""
+    try: cfg = json.load(open("config.json"))
+    except Exception: cfg = {}
+    base = (cfg.get("substack") or "").rstrip("/")
+    url = os.environ.get("SUBSTACK_FEED") or (base + "/feed" if base.startswith("https://") else "")
+    if not url:
+        print("Substack: not configured (set it in config.json)"); return
+    try:
+        data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
+        posts = []
+        for e in entries(data):
+            title = clean(e.get("title")); link = e.get("link", "")
+            if not title or not link: continue
+            desc = clean(e.get("description") or e.get("summary"))
+            d = parse_date(e.get("pubDate") or e.get("published") or e.get("updated")) or now
+            ids = [k for k, rx in TOPICS.items() if rx.search(title + " " + desc)]
+            posts.append({"t": d.isoformat(), "h": title, "u": link, "d": desc[:220], "c": ids})
+        posts.sort(key=lambda x: x["t"], reverse=True)
+        json.dump({"updated": now.isoformat(), "items": posts[:30]}, open("posts.json", "w"), ensure_ascii=False, indent=1)
+        print(f"Substack: wrote {len(posts[:30])} posts")
+    except Exception as ex:
+        print(f"Substack: FAILED ({ex})", file=sys.stderr)
 
 if __name__ == "__main__": main()

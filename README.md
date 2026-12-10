@@ -22,3 +22,10 @@ From then on the Action fetches the feeds every 3 hours and the page picks up th
 - Feeds sometimes change their URLs. The Action log shows which feeds failed; edit `FEEDS` to fix or add sources.
 - GitHub pauses scheduled workflows in repos with no activity for 60 days. If the feed stops, open Actions and re-enable it.
 - Headlines link to the publishers. Only titles are shown, no article text.
+
+## Corridor Analysis version: what changed
+- New header with the Corridor Analysis name and logo (SVG in `index.html`, search for `class="logo"` to restyle it).
+- Tabs: **Overview**, **News** (own tab with conflict / period / source / search filters), **Timeline**, **Analysis**.
+- Overview filters: level, region, **type**, **trend**, search. Each conflict shows **key figures** with sources.
+- **Substack:** put your address in `config.json`, for example `{"substack": "https://yourname.substack.com"}`. The Action then reads your Substack RSS feed into `posts.json` every 3 hours. Your latest posts appear in the Analysis tab, and posts that mention a conflict show up in that conflict's panel.
+- Trend labels and conflict types are editorial judgements. Key figures are as reported by the cited organisations and are often contested or unverified.

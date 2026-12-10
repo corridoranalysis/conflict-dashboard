@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>World Conflict Tracker</title>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22470%20397%20300%20285%22%3E%3Cpath%20fill%3D%22%230e1a2b%22%20d%3D%22M485%20412H698V451H524V628H698V667H485Z%22/%3E%3Crect%20x%3D%22578%22%20y%3D%22534%22%20width%3D%22177%22%20height%3D%2211%22%20fill%3D%22%23b5392d%22/%3E%3C/svg%3E"><title>Corridor Analysis · Global Conflict Tracker</title>
 <meta name="claude:search" content="An interactive world conflict tracker with a zoomable, draggable world map with country borders. Active armed conflicts are ranked by intensity (critical, high, elevated, watch), filterable by region, searchable, with dated recent developments and sources for each. Snapshot reporting through early December 2026. Similar to ISW, ACLED or Crisis Group trackers.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
@@ -42,9 +42,19 @@ svg{display:block;width:100%;height:auto;touch-action:none;cursor:grab}svg.drag{
 .row{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--bd);color:var(--fg);font:inherit;padding:10px 14px;cursor:pointer}
 .row:last-child{border:0}.row:hover,.row.sel{background:color-mix(in srgb,var(--ac) 12%,transparent)}.row small{color:var(--mut);display:block;font-size:12px}.row .l{margin-left:auto;font-size:12px;color:var(--mut)}
 .ni{padding:8px 0;border-bottom:1px solid var(--bd)}.ni:last-child{border:0}.ni a{color:var(--fg);text-decoration:none}.ni a:hover{text-decoration:underline}.ni small{display:block;color:var(--mut);font-size:12px}.tabs{display:flex;gap:6px;margin:6px 0 4px}.tabs .pill{padding:4px 12px;font-size:13px}.foot{margin-top:16px;font-size:12px;color:var(--mut)}
-</style></head><body>
-<header><div><h1>World Conflict Tracker</h1><p>Active armed conflicts, ranked by intensity. Click a marker or a row for the latest developments.</p></div><div class="snap"><b>Briefings:</b> editorial snapshot · news feed updates automatically · <span id="upd">Updated 9 Dec 2026</span></div></header>
-<div class="wrap">
+.brand{display:flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none}.logo{width:40px;height:40px;color:var(--fg);flex:none}
+.brand b{display:block;font-size:17px;letter-spacing:.22em;font-weight:600}.brand small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+#tabs{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}#tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font:inherit;font-size:14px;padding:8px 14px;cursor:pointer}#tabs button.on{color:var(--fg);border-color:var(--ac)}
+section[hidden]{display:none}select.f,#nq{background:var(--pn);color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px}#nq{min-width:190px}
+.tl{margin-left:100px;border-left:2px solid var(--bd);padding-left:22px}.tli{position:relative;padding:0 0 18px}.tli:before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--c,var(--ac));border:2px solid var(--bg);box-sizing:content-box}
+.tli time{position:absolute;left:-124px;width:86px;text-align:right;font-size:12px;color:var(--mut);top:3px}.tli b{font-weight:600}
+.fig{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:4px}.fig div{border:1px solid var(--bd);border-radius:8px;padding:8px 10px}.fig b{display:block;font-size:18px}.fig span{font-size:12px;color:var(--mut)}
+.post{padding:12px 0;border-bottom:1px solid var(--bd)}.post:last-child{border:0}.post a{color:var(--fg);font-weight:600;text-decoration:none}.post a:hover{text-decoration:underline}.post p{margin:3px 0 0;color:var(--mut);font-size:14px}
+.btn{display:inline-block;background:var(--ac);color:#fff;border-radius:8px;padding:9px 16px;text-decoration:none;font-size:14px;margin:0 8px 8px 0}.btn.o{background:none;color:var(--fg);border:1px solid var(--bd)}
+@media(max-width:700px){.tl{margin-left:0}.tli time{position:static;display:block;text-align:left;margin-bottom:2px}}
+.logo{width:46px;height:auto;flex:none}.brand{gap:16px}.brand b{font-size:20px;letter-spacing:.24em;font-weight:600;line-height:1.15}.brand small{font-size:11px;letter-spacing:.55em;font-weight:300;margin-top:2px}.tagl{border-left:1px solid var(--bd);padding-left:14px;color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase}@media(max-width:700px){.tagl{display:none}}</style></head><body>
+<header><a class="brand" href="#overview"><svg class="logo" viewBox="485 412 270 255" role="img" aria-label="Corridor Analysis"><path fill="currentColor" d="M485 412H698V451H524V628H698V667H485Z"/><rect x="578" y="534" width="177" height="11" fill="#b5392d"/></svg><span><b>CORRIDOR</b><small>ANALYSIS</small></span></a><span class="tagl">Global Conflict Tracker</span><nav id="tabs"></nav><div class="snap"><b>Briefings:</b> editorial snapshot · news feed updates automatically · <span id="upd">Updated 9 Dec 2026</span></div></header>
+<div class="wrap"><section id="v-overview">
 <div class="stats"><div class="st"><b id="n0">0</b><span>Conflicts shown</span></div><div class="st"><b id="n1">0</b><span><i class="dot" style="background:var(--cr)"></i>Critical</span></div><div class="st"><b id="n2">0</b><span><i class="dot" style="background:var(--hi)"></i>High</span></div><div class="st"><b id="n3">0</b><span><i class="dot" style="background:var(--el)"></i>Elevated / watch</span></div></div>
 <div class="bar" id="bar"></div>
 <div class="grid"><div>
@@ -52,7 +62,11 @@ svg{display:block;width:100%;height:auto;touch-action:none;cursor:grab}svg.drag{
 <div class="zb"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zr" aria-label="Reset view">⌂</button></div><div class="tip" id="tip"></div>
 <div class="leg"><span><i class="dot" style="background:var(--cr)"></i>Critical</span><span><i class="dot" style="background:var(--hi)"></i>High</span><span><i class="dot" style="background:var(--el)"></i>Elevated</span><span><i class="dot" style="background:var(--wa)"></i>Watch</span><span>Marker size also scales with intensity · scroll to zoom, drag to pan</span></div></div>
 <div class="list" id="list" style="margin-top:14px"></div>
-</div><div class="side"><div class="det" id="det"></div><div class="det" id="nw"></div></div></div>
+</div><div class="side"><div class="det" id="det"></div></div></div>
+</section>
+<section id="v-news" hidden><div class="bar" id="nbar"></div><p class="sub" id="nmeta" style="color:var(--mut);font-size:13px"></p><div class="det" id="nlist"></div></section>
+<section id="v-timeline" hidden><div class="bar" id="tbar"></div><div class="det" id="tl" style="padding-left:12px"></div></section>
+<section id="v-analysis" hidden><div class="det" id="ana"></div></section>
 <p class="foot">Intensity tiers are an editorial summary of reported scale and trend, not an official classification. Entries marked “context only” were not refreshed with dated reporting in this snapshot. Casualty and displacement figures are as reported by the cited sources and are contested in several cases.</p>
 </div>
 <script>
@@ -95,14 +109,33 @@ sm:"Escalation was reported during 2026 alongside UN-led talks. UN News reported
 {id:"nga",n:"Nigeria",rg:"Africa",lv:"watch",la:10.5,lo:8,sn:"Ongoing",pt:"Government vs jihadist insurgents; communal armed groups",sm:"Insurgency in the north-east and armed group violence elsewhere. Context only.",dv:[],sr:[["UCDP","https://ucdp.uu.se"]]},
 {id:"col",n:"Colombia",rg:"Americas",lv:"watch",la:4.5,lo:-73,sn:"Ongoing",pt:"Armed groups vs each other and civilians",sm:"Violence between armed groups and attacks on civilians persist despite peace efforts. Context only.",dv:[],sr:[["UCDP","https://ucdp.uu.se"]]}
 ];
+var X={
+ukr:{ty:"Interstate war",tr:"Escalating",fg:[["Civilians killed, Jan–Oct 2026","2,957","UN HRMMU"],["Civilians injured, Jan–Oct 2026","17,218","UN HRMMU"],["Civilians killed in Oct 2026","372","UN HRMMU, +95% y/y"],["Verified civilian deaths since Feb 2022","17,994","UN, cited by Ukraine ombudsman"],["Russian losses, Nov 2026","68,104","Ukraine General Staff via ISW"]]},
+irn:{ty:"Interstate war",tr:"Escalating",fg:[]},
+sdn:{ty:"Civil war",tr:"Escalating",fg:[["Killed (estimate)","~150,000","Al Jazeera, Nov 2026"],["Displaced","14M+","Al Jazeera, Nov 2026"],["Families displaced in a week, Blue Nile","8,300","IOM via OCHA, Dec 2026"]]},
+gaza:{ty:"Cross-border conflict",tr:"Fragile ceasefire",fg:[["Palestinians killed (Gaza MoH, mid-2026)","73,407","Shafaq News citing MoH"],["Reported injured (Gaza MoH)","176,416","OCHA snapshot, 2 Dec 2026"],["Killed since ceasefire","≥1,460","Gaza MoH via Al Jazeera, 7 Oct"],["Aid workers killed","≥600","OCHA, 26 Nov 2026"],["Structures destroyed or damaged","82%","UNOSAT, Jun 2026"],["Facing acute food insecurity, Jul–Dec","1.4M (67%)","IPC via OCHA"]]},
+lbn:{ty:"Cross-border conflict",tr:"Fragile ceasefire",fg:[["Killed in Israeli strikes, early Dec","12","Lebanese health ministry via Asharq Al-Awsat"]]},
+mmr:{ty:"Civil war",tr:"Escalating",fg:[["Killed in Mrauk-U air raids, 28 Nov","≥70","Opposition groups via Al Jazeera"],["Conflict incidents, 27 Nov–3 Dec","≥156","NLTA via DMG"]]},
+drc:{ty:"Civil war",tr:"Stable",fg:[]},
+yem:{ty:"Civil war",tr:"Escalating",fg:[]},
+sah:{ty:"Insurgency",tr:"Stable",fg:[]},
+mex:{ty:"Organised crime",tr:"Stable",fg:[["Fatalities in recent counting","1,000+","UCDP preliminary"]]},
+hti:{ty:"Organised crime",tr:"Stable",fg:[]},
+pak:{ty:"Interstate war",tr:"Escalating",fg:[["Reko Diq attack deaths, 5–6 Dec","8","Incl. 3 foreigners"],["Nimroz strike, Afghan account","3 killed, 4 hurt","ABC/AP, 8 Dec"],["Nimroz strike, Pakistani account","36+ militants","Pakistan govt, unverified"]]},
+som:{ty:"Insurgency",tr:"Stable",fg:[]},
+ssd:{ty:"Civil war",tr:"Stable",fg:[]},
+nga:{ty:"Insurgency",tr:"Stable",fg:[]},
+col:{ty:"Insurgency",tr:"Stable",fg:[]}};
+D.forEach(function(c){var x=X[c.id]||{};c.ty=x.ty;c.tr=x.tr;c.fg=x.fg||[]});
 var $=function(i){return document.getElementById(i)},NS="http://www.w3.org/2000/svg";
-var F={lv:"all",rg:"all",q:""},sel="ukr",view={x:0,y:0,w:1000,h:395};
+var F={lv:"all",rg:"all",ty:"all",tr:"all",q:""},sel="ukr",view={x:0,y:0,w:1000,h:395};
 function pos(c){return[(c.lo+180)*1000/360,(84-c.la)*1000/360]}
 function mk(tag,at,par){var e=document.createElementNS(NS,tag);for(var k in at)e.setAttribute(k,at[k]);if(par)par.appendChild(e);return e}
-function vis(){var q=F.q.toLowerCase();return D.filter(function(c){return(F.lv=="all"||c.lv==F.lv||(F.lv=="elevated"&&c.lv=="watch"&&false))&&(F.rg=="all"||c.rg==F.rg)&&(!q||(c.n+c.sm+c.pt+c.rg).toLowerCase().indexOf(q)>-1)}).sort(function(a,b){return LV[a.lv].o-LV[b.lv].o})}
+function vis(){var q=F.q.toLowerCase();return D.filter(function(c){return(F.lv=="all"||c.lv==F.lv||(F.lv=="elevated"&&c.lv=="watch"&&false))&&(F.rg=="all"||c.rg==F.rg)&&(F.ty=="all"||c.ty==F.ty)&&(F.tr=="all"||c.tr==F.tr)&&(!q||(c.n+c.sm+c.pt+c.rg).toLowerCase().indexOf(q)>-1)}).sort(function(a,b){return LV[a.lv].o-LV[b.lv].o})}
 function bar(){var b=$("bar");b.innerHTML="";function pill(t,k,v){var e=document.createElement("button");e.className="pill"+(F[k]==v?" on":"");e.textContent=t;e.onclick=function(){F[k]=v;bar();draw()};b.appendChild(e)}
 pill("All levels","lv","all");["critical","high","elevated","watch"].forEach(function(l){pill(LV[l].n,"lv",l)});
 var s=document.createElement("span");s.className="sep";b.appendChild(s);pill("All regions","rg","all");["Europe","Middle East","Africa","Asia","Americas"].forEach(function(r){pill(r,"rg",r)});
+[["ty","All types"],["tr","Any trend"]].forEach(function(x){var e=document.createElement("select");e.className="f";var o=document.createElement("option");o.value="all";o.textContent=x[1];e.appendChild(o);D.map(function(c){return c[x[0]]}).filter(function(v,j,a){return v&&a.indexOf(v)==j}).sort().forEach(function(v){var q=document.createElement("option");q.value=q.textContent=v;e.appendChild(q)});e.value=F[x[0]];e.onchange=function(){F[x[0]]=e.value;draw()};b.appendChild(e)});
 var i=document.createElement("input");i.id="q";i.placeholder="Search conflicts…";i.value=F.q;i.oninput=function(){F.q=i.value;draw(true)};b.appendChild(i)}
 function draw(keep){var v=vis();if(!v.some(function(c){return c.id==sel}))sel=v.length?v[0].id:null;
 $("n0").textContent=v.length;$("n1").textContent=v.filter(function(c){return c.lv=="critical"}).length;$("n2").textContent=v.filter(function(c){return c.lv=="high"}).length;$("n3").textContent=v.filter(function(c){return c.lv=="elevated"||c.lv=="watch"}).length;
@@ -118,9 +151,9 @@ b.innerHTML='<i class="dot" style="background:'+LV[c.lv].c+'"></i><span>'+c.n+'<
 if(!v.length)l.innerHTML='<div class="row nr">No conflicts match these filters.</div>';
 var c=D.filter(function(x){return x.id==sel})[0],d=$("det");
 if(!c){d.innerHTML='<p class="nr">Select a conflict.</p>';return}
-var h='<h2>'+c.n+'</h2><span class="tg lv" style="background:'+LV[c.lv].c+'">'+LV[c.lv].n+'</span><span class="tg">'+c.rg+'</span><span class="tg">'+c.sn+'</span><p>'+c.sm+'</p><h3>Parties</h3><p>'+c.pt+'</p><h3>Recent developments</h3>';
+var h='<h2>'+c.n+'</h2><span class="tg lv" style="background:'+LV[c.lv].c+'">'+LV[c.lv].n+'</span><span class="tg">'+c.rg+'</span><span class="tg">'+c.sn+'</span><span class="tg">'+(c.ty||"")+'</span><span class="tg">Trend: '+(c.tr||"n/a")+'</span><p>'+c.sm+'</p><h3>Parties</h3><p>'+c.pt+'</p>'+figs(c)+'<h3>Recent developments</h3>';
 h+=c.dv.length?'<ul>'+c.dv.map(function(x){return'<li><b>'+x[0]+':</b> '+x[1]+'</li>'}).join("")+'</ul>':'<p class="nr">Context only. No dated developments were refreshed for this entry in this snapshot.</p>';
-h+='<h3>Sources</h3><ul>'+c.sr.map(function(x){return'<li><a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a></li>'}).join("")+'</ul>';d.innerHTML=h;if(typeof renderNews=="function")renderNews()}
+h+='<h3>Sources</h3><ul>'+c.sr.map(function(x){return'<li><a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a></li>'}).join("")+'</ul>';d.innerHTML=h;if(typeof renderRelated=="function")renderRelated()}
 function apply(){$("svg").setAttribute("viewBox",view.x+" "+view.y+" "+view.w+" "+view.h)}
 function clamp(){view.w=Math.max(80,Math.min(1000,view.w));view.h=view.w*.395;view.x=Math.max(0,Math.min(1000-view.w,view.x));view.y=Math.max(0,Math.min(395-view.h,view.y))}
 function zoom(f,cx,cy){var nx=view.x+(cx-view.x)*(1-f),ny=view.y+(cy-view.y)*(1-f);view.x=nx;view.y=ny;view.w*=f;clamp();apply();draw()}
@@ -133,10 +166,83 @@ if(dr.m){view.x=dr.vx-dx/b.width*view.w;view.y=dr.vy-dy/b.height*view.h;clamp();
 window.addEventListener("pointerup",function(){dr=null;sv.classList.remove("drag")});
 $("zi").onclick=function(){zoom(.7,view.x+view.w/2,view.y+view.h/2)};$("zo").onclick=function(){zoom(1.4,view.x+view.w/2,view.y+view.h/2)};
 $("zr").onclick=function(){view={x:0,y:0,w:1000,h:395};apply();draw()};
+var CFG={substack:""},POSTS=null,NF={c:"all",s:"all",p:"7",q:"",sOk:0},TF={c:"all",r:"all"};
+var TABS=[["overview","Overview"],["news","News"],["timeline","Timeline"],["analysis","SUBSTACK ARTICLE"]];
+var TL=[
+["2026-12-08","8 Dec","pak","Pakistan airstrikes in Nimroz. Afghan officials say 3 killed; Pakistan says 36+ militants."],
+["2026-12-07","7 Dec","irn","Iranian media report four tankers hit mines in Hormuz; Vance acknowledges an “acceleration”."],
+["2026-12-07","7 Dec","gaza","Israeli strike hits an apartment in Gaza City despite the ceasefire."],
+["2026-12-06","6 Dec","irn","IRGC Navy chief says the Strait of Hormuz is effectively closed."],
+["2026-12-06","6 Dec","pak","Eight killed in attack on the Reko Diq mine project (reported 5–6 Dec); BLF claims it."],
+["2026-12-05","5 Dec","ukr","Russian strikes hit energy facilities in Odesa, Kharkiv and Dnipropetrovsk."],
+["2026-12-05","5 Dec","sdn","RSF renews attacks on the army HQ in Babanusa, West Kordofan."],
+["2026-12-04","4 Dec","ukr","EU, NATO and Ukraine issue joint statement on readiness for peace negotiations."],
+["2026-12-04","4 Dec","lbn","Fourth day of Hezbollah supporter protests in Beirut."],
+["2026-12-03","3 Dec","gaza","US-led stabilisation force says first 500 troops deploy within 60 days."],
+["2026-12-02","2 Dec","mmr","Junta airstrike hits a school in southern Myawaddy."],
+["2026-12-01","1 Dec","ukr","ISW: Russian gross gains in November about 232 km² vs 214 km² for Ukraine."],
+["2026-11-30","30 Nov","mmr","UK sanctions five Myanmar junta officers."],
+["2026-11-28","28 Nov","mmr","Air raids on Mrauk-U kill at least 70 civilians, opposition groups say."],
+["2026-11-17","17 Nov","ukr","UN: 372 civilians killed in October, the deadliest October since 2022."],
+["2026-11-14","14 Nov","sdn","Analysis: army gains in Kordofan could turn the tide against the RSF."],
+["2026-11-03","3 Nov","ukr","Mass-casualty glide-bomb attack in Zaporizhzhia region, per UN monitors."],
+["2026-02-28","28 Feb","irn","US–Israel war on Iran begins; Lebanon front reignites."],
+["2026-02-15","Feb 2026","pak","Fighting resumes; Pakistan describes the conflict as “open war”."],
+["2026-02-02","2 Feb","gaza","Rafah crossing reopens for medical evacuations."],
+["2025-10-10","10 Oct 2025","gaza","Gaza ceasefire takes effect."]];
+function figs(c){var f=c.fg||[],h="<h3>Key figures</h3>";if(!f.length)return h+'<p class="nr">No verified figures in this snapshot.</p>';return h+'<div class="fig">'+f.map(function(x){return"<div><b>"+x[1]+"</b><span>"+x[0]+" · "+x[2]+"</span></div>"}).join("")+"</div>"}
+function ok(u){return /^https?:\/\//.test(u)}
+function renderRelated(){var d=$("det"),c=D.filter(function(x){return x.id==sel})[0];if(!c||!POSTS||!POSTS.items)return;var p=POSTS.items.filter(function(x){return x.c.indexOf(c.id)>-1}).slice(0,3);if(!p.length)return;
+var h=document.createElement("h3");h.textContent="Corridor Analysis on this";d.appendChild(h);var u=document.createElement("ul");
+p.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a");a.textContent=x.h;if(ok(x.u)){a.href=x.u;a.target="_blank";a.rel="noopener"}li.appendChild(a);u.appendChild(li)});d.appendChild(u)}
+function opt(s,v,t){var e=document.createElement("option");e.value=v;e.textContent=t;s.appendChild(e)}
+function nbar(){var b=$("nbar");if(b.dataset.ok)return;b.dataset.ok=1;
+function mk(k,o){var s=document.createElement("select");s.className="f";o.forEach(function(x){opt(s,x[0],x[1])});s.value=NF[k];s.onchange=function(){NF[k]=s.value;renderNews()};b.appendChild(s);return s}
+mk("c",[["all","All conflicts"]].concat(D.map(function(c){return[c.id,c.n]})));mk("p",[["1","Last 24 hours"],["3","Last 3 days"],["7","Last 7 days"]]);NF.sEl=mk("s",[["all","All sources"]]);
+var i=document.createElement("input");i.id="nq";i.placeholder="Search headlines…";i.oninput=function(){NF.q=i.value;renderNews()};b.appendChild(i)}
+function renderNews(){nbar();var l=$("nlist"),m=$("nmeta");l.innerHTML="";
+if(NEWS===null){m.textContent="Loading…";return}
+if(NEWS===0){m.textContent="News feed unavailable. It loads when the page is served from your website.";return}
+if(!NF.sOk){NF.sOk=1;NEWS.items.map(function(x){return x.s}).filter(function(v,i,a){return a.indexOf(v)==i}).sort().forEach(function(s){opt(NF.sEl,s,s)})}
+var lim=Date.now()-NF.p*864e5,q=NF.q.toLowerCase();
+var it=NEWS.items.filter(function(x){return(NF.c=="all"||x.c.indexOf(NF.c)>-1)&&(NF.s=="all"||x.s==NF.s)&&Date.parse(x.t)>=lim&&(!q||x.h.toLowerCase().indexOf(q)>-1)});
+m.textContent=(NEWS.updated?"Feed checked "+ago(NEWS.updated)+" · refreshes about every 3 hours · ":"Waiting for the first automatic update · ")+it.length+" headlines";
+if(!it.length){var p=document.createElement("p");p.className="nr";p.textContent="No matching headlines.";l.appendChild(p)}
+it.slice(0,100).forEach(function(x){var d=document.createElement("div");d.className="ni";var a=document.createElement("a");a.textContent=x.h;if(ok(x.u)){a.href=x.u;a.target="_blank";a.rel="noopener"}d.appendChild(a);
+var s=document.createElement("small");s.textContent=x.s+" · "+ago(x.t)+" · "+x.c.map(function(id){return(D.filter(function(c){return c.id==id})[0]||{}).n}).join(", ");d.appendChild(s);l.appendChild(d)})}
+function tbar(){var b=$("tbar");if(b.dataset.ok)return;b.dataset.ok=1;
+var s=document.createElement("select");s.className="f";opt(s,"all","All conflicts");D.forEach(function(c){opt(s,c.id,c.n)});s.onchange=function(){TF.c=s.value;renderTL()};b.appendChild(s);
+var r=document.createElement("select");r.className="f";[["all","All dates"],["30","Last 30 days"],["7","Last 7 days"]].forEach(function(x){opt(r,x[0],x[1])});r.onchange=function(){TF.r=r.value;renderTL()};b.appendChild(r)}
+function renderTL(){tbar();var box=$("tl");box.innerHTML="";var lim=TF.r=="all"?0:Date.now()-TF.r*864e5;
+var ev=TL.filter(function(e){return(TF.c=="all"||e[2]==TF.c)&&Date.parse(e[0])>=lim}).sort(function(a,b){return Date.parse(b[0])-Date.parse(a[0])});
+if(!ev.length){box.innerHTML='<p class="nr">No events in this range.</p>';return}
+var w=document.createElement("div");w.className="tl";
+ev.forEach(function(e){var c=D.filter(function(x){return x.id==e[2]})[0]||{},d=document.createElement("div");d.className="tli";d.style.setProperty("--c",(LV[c.lv]||{}).c||"var(--ac)");d.innerHTML="<time>"+e[1]+"</time><b>"+c.n+"</b><br>"+e[3];w.appendChild(d)});box.appendChild(w)}
+function renderAna(){var b=$("ana");b.innerHTML="";var s=(CFG.substack||"").replace(/\/+$/,"");
+var h=document.createElement("h2");h.textContent="SUBSTACK ARTICLE";b.appendChild(h);
+var p=document.createElement("p");p.textContent="Independent geopolitical analysis. This tracker gives the daily picture; the long-form analysis is published on Substack.";b.appendChild(p);
+var bx=document.createElement("p");bx.style.marginTop="12px";
+if(/^https:\/\//.test(s)){[["Subscribe",s+"/subscribe",""],["Read all posts",s,"o"]].forEach(function(x){var a=document.createElement("a");a.className="btn "+x[2];a.textContent=x[0];a.href=x[1];a.target="_blank";a.rel="noopener";bx.appendChild(a)})}
+else{bx.className="nr";bx.textContent="Add your Substack address to config.json to show the Subscribe button and your latest posts here."}
+b.appendChild(bx);var t=document.createElement("h3");t.textContent="Latest posts";b.appendChild(t);
+if(POSTS===null){var l=document.createElement("p");l.className="nr";l.textContent="Loading…";b.appendChild(l);return}
+if(!POSTS.items||!POSTS.items.length){var n=document.createElement("p");n.className="nr";n.textContent="No posts yet. They appear after the next automatic update.";b.appendChild(n);return}
+POSTS.items.slice(0,10).forEach(function(x){var d=document.createElement("div");d.className="post";var a=document.createElement("a");a.textContent=x.h;if(ok(x.u)){a.href=x.u;a.target="_blank";a.rel="noopener"}d.appendChild(a);
+var m=document.createElement("small");m.style.display="block";m.style.color="var(--mut)";m.textContent=new Date(x.t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});d.appendChild(m);
+if(x.d){var q=document.createElement("p");q.textContent=x.d;d.appendChild(q)}b.appendChild(d)})}
+function route(){var h=(location.hash||"#overview").slice(1);if(!TABS.some(function(t){return t[0]==h}))h="overview";
+TABS.forEach(function(t){$("v-"+t[0]).hidden=t[0]!=h});
+[].forEach.call(document.querySelectorAll("#tabs button"),function(b){b.classList.toggle("on",b.dataset.t==h)});
+if(h=="news")renderNews();if(h=="timeline")renderTL();if(h=="analysis")renderAna()}
+TABS.forEach(function(t){var b=document.createElement("button");b.textContent=t[1];b.dataset.t=t[0];b.onclick=function(){location.hash=t[0]};$("tabs").appendChild(b)});
+window.addEventListener("hashchange",route);
+function getj(u,f){fetch(u+"?"+Date.now()).then(function(r){return r.json()}).then(f).catch(function(){})}
+getj("config.json",function(j){CFG=j;renderAna()});
+getj("posts.json",function(j){POSTS=j;renderAna();renderRelated()});
 var UPD=Date.parse("2026-12-09T12:50:00Z");function rel(){var h=Math.floor((Date.now()-UPD)/36e5),t;if(h<1)t="less than an hour ago";else if(h<48)t=h+(h==1?" hour ago":" hours ago");else t=Math.floor(h/24)+" days ago";var s="Updated "+t+" (9 Dec 2026, 12:50 UTC)";if(h>=24)s+=" · may be out of date";$("upd").textContent=s}
 var NEWS=null,nm="sel";
 function ago(t){var m=Math.floor((Date.now()-Date.parse(t))/6e4);return m<60?Math.max(m,1)+" min ago":m<1440?Math.floor(m/60)+" h ago":Math.floor(m/1440)+" d ago"}
-function renderNews(){var b=$("nw");b.innerHTML="";var h=document.createElement("h3");h.style.marginTop="0";h.textContent="Live news feed";b.appendChild(h);
+function renderNewsOld(){return;var b=$("nw");b.innerHTML="";var h=document.createElement("h3");h.style.marginTop="0";h.textContent="Live news feed";b.appendChild(h);
 var tb=document.createElement("div");tb.className="tabs";[["sel","Selected conflict"],["all","All conflicts"]].forEach(function(x){var e=document.createElement("button");e.className="pill"+(nm==x[0]?" on":"");e.textContent=x[1];e.onclick=function(){nm=x[0];renderNews()};tb.appendChild(e)});b.appendChild(tb);
 var p=document.createElement("p");p.className="nr";
 if(NEWS===null){p.textContent="Loading…";b.appendChild(p);return}
@@ -148,5 +254,5 @@ it.forEach(function(x){var d=document.createElement("div");d.className="ni";var 
 function loadNews(){fetch("news.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){NEWS=j;renderNews()}).catch(function(){NEWS=0;renderNews()})}
 loadNews();setInterval(loadNews,3e5);
 rel();setInterval(rel,6e4);
-bar();draw();
+bar();draw();route();
 </script></body></html>
