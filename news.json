@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:26:20.839839+00:00",
+ "updated": "2026-12-10T02:34:23.943541+00:00",
  "items": [
   {
    "t": "2026-12-10T02:05:53+00:00",
@@ -22,7 +22,7 @@
   {
    "t": "2026-12-10T00:00:00+00:00",
    "s": "Al Jazeera",
-   "h": "Iran war live: Rubio says economic pressure against Iran will continue",
+   "h": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
    "c": [
     "irn"
@@ -138,6 +138,24 @@
    ]
   },
   {
+   "t": "2026-12-09T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-09T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+   "c": [
+    "drc"
+   ]
+  },
+  {
    "t": "2026-12-09T11:45:11+00:00",
    "s": "The Guardian",
    "h": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
@@ -212,6 +230,71 @@
    ]
   },
   {
+   "t": "2026-12-08T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-08T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-08T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-07T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+   "c": [
+    "gaza",
+    "sdn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-07T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-07T12:00:00+00:00",
+   "s": "UN News",
+   "h": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-06T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Deadly fighting derails Ebola response in DR Congo",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+   "c": [
+    "drc"
+   ]
+  },
+  {
    "t": "2026-12-06T09:43:22+00:00",
    "s": "The Guardian",
    "h": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
@@ -227,6 +310,16 @@
    "u": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
    "c": [
     "mmr"
+   ]
+  },
+  {
+   "t": "2026-12-05T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+   "c": [
+    "ukr",
+    "drc"
    ]
   }
  ]
