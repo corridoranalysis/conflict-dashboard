@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-10T21:58:06.038962+00:00",
+ "updated": "2026-12-11T13:41:48.027775+00:00",
  "items": [
+  {
+   "t": "2026-12-11T13:33:39+00:00",
+   "s": "BBC World",
+   "h": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+   "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T13:24:53+00:00",
+   "s": "Al Jazeera",
+   "h": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-11T13:06:06+00:00",
+   "s": "The Guardian",
+   "h": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
+   "u": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T12:58:21+00:00",
+   "s": "Al Jazeera",
+   "h": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+   "u": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-11T12:40:48+00:00",
+   "s": "The Guardian",
+   "h": "Four killed and one injured in suspected car bombing in central Kyiv",
+   "u": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T12:20:40+00:00",
+   "s": "BBC World",
+   "h": "'No siren, no warning': At scene of Kyiv car bomb attack",
+   "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T10:26:24+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+   "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T09:57:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-11T08:53:06+00:00",
+   "s": "The Guardian",
+   "h": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+   "u": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-11T08:27:52+00:00",
+   "s": "Al Jazeera",
+   "h": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+   "u": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+   "c": [
+    "hti"
+   ]
+  },
+  {
+   "t": "2026-12-11T06:44:48+00:00",
+   "s": "The Guardian",
+   "h": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+   "u": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T06:23:16+00:00",
+   "s": "The Guardian",
+   "h": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "u": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-10T21:37:53+00:00",
+   "s": "BBC World",
+   "h": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+   "u": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-10T21:23:28+00:00",
    "s": "Al Jazeera",
@@ -98,6 +215,16 @@
    "u": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
    "c": [
     "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-10T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+   "c": [
+    "gaza",
+    "yem"
    ]
   },
   {
