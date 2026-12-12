@@ -1,13 +1,113 @@
 {
- "updated": "2026-12-11T13:41:48.027775+00:00",
+ "updated": "2026-12-12T07:24:12.490799+00:00",
  "items": [
   {
-   "t": "2026-12-11T13:33:39+00:00",
+   "t": "2026-12-12T06:02:14+00:00",
    "s": "BBC World",
-   "h": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+   "h": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-12T06:00:30+00:00",
+   "s": "The Guardian",
+   "h": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+   "u": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-12T00:00:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Somali military helicopter crash kills 13",
+   "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+   "c": [
+    "som"
+   ]
+  },
+  {
+   "t": "2026-12-12T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-11T22:21:56+00:00",
+   "s": "BBC World",
+   "h": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
    "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T21:41:24+00:00",
+   "s": "The Guardian",
+   "h": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "u": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-11T21:26:44+00:00",
+   "s": "Al Jazeera",
+   "h": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+   "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T21:15:44+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T16:43:48+00:00",
+   "s": "BBC World",
+   "h": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T16:40:42+00:00",
+   "s": "The Guardian",
+   "h": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+   "u": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T15:48:47+00:00",
+   "s": "The Guardian",
+   "h": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+   "u": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-11T13:57:00+00:00",
+   "s": "DW",
+   "h": "How strong is Hamas in Gaza after years of war?",
+   "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "gaza"
    ]
   },
   {
@@ -20,15 +120,6 @@
    ]
   },
   {
-   "t": "2026-12-11T13:06:06+00:00",
-   "s": "The Guardian",
-   "h": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
-   "u": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
    "t": "2026-12-11T12:58:21+00:00",
    "s": "Al Jazeera",
    "h": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
@@ -38,19 +129,28 @@
    ]
   },
   {
-   "t": "2026-12-11T12:40:48+00:00",
-   "s": "The Guardian",
-   "h": "Four killed and one injured in suspected car bombing in central Kyiv",
-   "u": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+   "t": "2026-12-11T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168993",
    "c": [
-    "ukr"
+    "hti"
    ]
   },
   {
-   "t": "2026-12-11T12:20:40+00:00",
-   "s": "BBC World",
-   "h": "'No siren, no warning': At scene of Kyiv car bomb attack",
-   "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "t": "2026-12-11T12:00:00+00:00",
+   "s": "UN News",
+   "h": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-11T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168984",
    "c": [
     "ukr"
    ]
