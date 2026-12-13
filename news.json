@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-13T00:53:24.536437+00:00",
+ "updated": "2026-12-13T17:00:35.215760+00:00",
  "items": [
+  {
+   "t": "2026-12-13T16:41:14+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran’s FM makes historic Libya visit in push for African ties",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+   "c": [
+    "irn",
+    "sah"
+   ]
+  },
+  {
+   "t": "2026-12-13T16:07:42+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+   "u": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-13T16:00:03+00:00",
+   "s": "Al Jazeera",
+   "h": "Six Colombian soldiers killed in attack near Venezuelan border",
+   "u": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-13T15:35:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "u": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-13T13:54:56+00:00",
+   "s": "Al Jazeera",
+   "h": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+   "u": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-13T12:37:55+00:00",
+   "s": "Al Jazeera",
+   "h": "How war is reshaping business, trade and the economy in Sudan",
+   "u": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-13T06:48:00+00:00",
+   "s": "DW",
+   "h": "Ukrainian steel town in dire straits as Russia's war grinds on",
+   "u": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-13T00:00:00+00:00",
    "s": "Al Jazeera",
@@ -791,33 +855,6 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168945",
    "c": [
     "drc"
-   ]
-  },
-  {
-   "t": "2026-12-06T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Deadly fighting derails Ebola response in DR Congo",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-06T09:43:22+00:00",
-   "s": "The Guardian",
-   "h": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-   "u": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "c": [
-    "pak"
-   ]
-  },
-  {
-   "t": "2026-12-06T07:00:49+00:00",
-   "s": "The Guardian",
-   "h": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-   "u": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-   "c": [
-    "mmr"
    ]
   }
  ]
