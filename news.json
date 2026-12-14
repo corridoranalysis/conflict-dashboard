@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-13T17:00:35.215760+00:00",
+ "updated": "2026-12-14T07:23:38.639320+00:00",
  "items": [
+  {
+   "t": "2026-12-14T05:35:32+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran claims drone attack on Kuwaiti airbase",
+   "u": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-14T05:00:25+00:00",
+   "s": "The Guardian",
+   "h": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "u": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-14T03:52:09+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-14T01:18:38+00:00",
+   "s": "BBC World",
+   "h": "Burnham will call out Putin if he joins G20 via video",
+   "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-14T00:05:57+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+   "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+   "c": [
+    "irn",
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-14T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-13T20:00:12+00:00",
+   "s": "The Guardian",
+   "h": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+   "u": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-13T16:41:14+00:00",
    "s": "Al Jazeera",
