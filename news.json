@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-14T07:23:38.639320+00:00",
+ "updated": "2026-12-15T06:07:23.962537+00:00",
  "items": [
+  {
+   "t": "2026-12-15T05:27:07+00:00",
+   "s": "The Guardian",
+   "h": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
+   "u": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-15T05:00:12+00:00",
+   "s": "The Guardian",
+   "h": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+   "u": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-15T04:15:13+00:00",
+   "s": "BBC World",
+   "h": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-15T02:22:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Israel strikes Lebanon in first attack under new Eisenkot government",
+   "u": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-15T00:33:48+00:00",
+   "s": "Al Jazeera",
+   "h": "Houthis claim dozens killed in Saudi-led strike on prison",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-15T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-14T22:21:49+00:00",
+   "s": "Al Jazeera",
+   "h": "US lawmakers, advocates push for reforms to prevent military suicides",
+   "u": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-14T18:16:02+00:00",
+   "s": "BBC World",
+   "h": "At least 13 killed in armed attack in Colombia, president says",
+   "u": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-14T16:03:02+00:00",
+   "s": "BBC World",
+   "h": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-14T15:35:35+00:00",
+   "s": "The Guardian",
+   "h": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-14T14:34:54+00:00",
+   "s": "The Guardian",
+   "h": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+   "u": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-14T14:07:45+00:00",
+   "s": "The Guardian",
+   "h": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+   "u": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-14T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "c": [
+    "ukr",
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-14T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Security Council LIVE: Ukraine under fire",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-14T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-14T09:57:54+00:00",
+   "s": "The Guardian",
+   "h": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "u": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "c": [
+    "som"
+   ]
+  },
   {
    "t": "2026-12-14T05:35:32+00:00",
    "s": "Al Jazeera",
@@ -323,7 +468,7 @@
   {
    "t": "2026-12-11T12:00:00+00:00",
    "s": "UN News",
-   "h": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "h": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168993",
    "c": [
     "hti"
@@ -890,35 +1035,6 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168957",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-07T12:00:00+00:00",
-   "s": "UN News",
-   "h": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-   "c": [
-    "gaza",
-    "sdn",
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-07T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-07T12:00:00+00:00",
-   "s": "UN News",
-   "h": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-   "c": [
-    "drc"
    ]
   }
  ]
