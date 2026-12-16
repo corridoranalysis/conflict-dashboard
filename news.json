@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-15T06:07:23.962537+00:00",
+ "updated": "2026-12-16T04:06:24.894820+00:00",
  "items": [
+  {
+   "t": "2026-12-16T02:59:30+00:00",
+   "s": "The Guardian",
+   "h": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+   "u": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-16T02:34:59+00:00",
+   "s": "BBC World",
+   "h": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-16T02:09:22+00:00",
+   "s": "Al Jazeera",
+   "h": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-16T01:56:16+00:00",
+   "s": "Al Jazeera",
+   "h": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+   "c": [
+    "pak"
+   ]
+  },
+  {
+   "t": "2026-12-16T01:35:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-16T00:11:02+00:00",
+   "s": "Al Jazeera",
+   "h": "How is Sudan’s war testing regional alliances?",
+   "u": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-16T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-15T23:22:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-15T21:45:45+00:00",
+   "s": "Al Jazeera",
+   "h": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-15T21:32:38+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-15T21:00:08+00:00",
+   "s": "The Guardian",
+   "h": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+   "u": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-15T17:32:27+00:00",
+   "s": "BBC World",
+   "h": "UN decries Haiti raids that killed nearly 300 people",
+   "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "hti"
+   ]
+  },
+  {
+   "t": "2026-12-15T14:46:47+00:00",
+   "s": "BBC World",
+   "h": "Israel and EU's top diplomats promise to repair strained relations",
+   "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-15T13:59:12+00:00",
+   "s": "The Guardian",
+   "h": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+   "u": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+   "c": [
+    "hti"
+   ]
+  },
+  {
+   "t": "2026-12-15T12:00:07+00:00",
+   "s": "The Guardian",
+   "h": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-15T06:00:12+00:00",
+   "s": "The Guardian",
+   "h": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+   "u": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2026-12-15T05:27:07+00:00",
    "s": "The Guardian",
@@ -990,51 +1134,6 @@
    "u": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-08T16:20:00+00:00",
-   "s": "DW",
-   "h": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-   "u": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-08T12:18:11+00:00",
-   "s": "BBC World",
-   "h": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-08T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-08T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-08T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-   "c": [
-    "ukr"
    ]
   }
  ]
