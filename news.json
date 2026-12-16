@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T16:41:44.552452+00:00",
+ "updated": "2026-12-16T23:45:23.918471+00:00",
  "items": [
+  {
+   "t": "2026-12-16T22:32:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-16T21:04:10+00:00",
+   "s": "Al Jazeera",
+   "h": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-16T20:48:09+00:00",
+   "s": "The Guardian",
+   "h": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+   "u": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-16T20:36:00+00:00",
+   "s": "DW",
+   "h": "Ukraine wants to boost mobilization despite war fatigue",
+   "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-16T16:31:39+00:00",
    "s": "The Guardian",
@@ -71,6 +107,15 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169012",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-16T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+   "c": [
+    "hti"
    ]
   },
   {
@@ -1023,88 +1068,6 @@
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-09T23:29:12+00:00",
-   "s": "The Guardian",
-   "h": "Colombia president says his helicopter targeted in drone attack",
-   "u": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-09T22:26:58+00:00",
-   "s": "Al Jazeera",
-   "h": "Colombia’s president says drone attack targeting his helicopter killed one",
-   "u": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-09T22:21:04+00:00",
-   "s": "The Guardian",
-   "h": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-   "u": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-   "c": [
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-09T22:10:12+00:00",
-   "s": "Al Jazeera",
-   "h": "Haiti gang violence drives families from their homes in Carrefour",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-   "c": [
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-09T20:02:41+00:00",
-   "s": "Al Jazeera",
-   "h": "US House passes stopgap funding bill as government shutdown looms",
-   "u": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-09T19:36:54+00:00",
-   "s": "The Guardian",
-   "h": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-09T19:25:51+00:00",
-   "s": "BBC World",
-   "h": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "u": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-09T19:00:14+00:00",
-   "s": "The Guardian",
-   "h": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-   "u": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-   "c": [
-    "irn",
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-09T17:10:54+00:00",
-   "s": "The Guardian",
-   "h": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-   "u": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-   "c": [
-    "ukr"
    ]
   }
  ]
