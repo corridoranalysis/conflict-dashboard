@@ -1,13 +1,49 @@
 {
- "updated": "2026-12-17T12:22:42.754695+00:00",
+ "updated": "2026-12-17T19:30:46.760305+00:00",
  "items": [
   {
-   "t": "2026-12-17T12:01:08+00:00",
+   "t": "2026-12-17T14:54:44+00:00",
    "s": "The Guardian",
-   "h": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+   "h": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
    "u": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-17T14:54:00+00:00",
+   "s": "DW",
+   "h": "ECB raises interest rates again amid Iran war energy inflation",
+   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-17T14:47:50+00:00",
+   "s": "Al Jazeera",
+   "h": "US Air Force officer first to be discharged for opposing Iran war",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-17T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-17T12:00:00+00:00",
+   "s": "UN News",
+   "h": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+   "c": [
+    "yem"
    ]
   },
   {
@@ -932,60 +968,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-10T19:23:11+00:00",
-   "s": "BBC World",
-   "h": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "u": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-10T19:03:48+00:00",
-   "s": "Al Jazeera",
-   "h": "What’s the impact of renewed violence in Somalia?",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-   "c": [
-    "som"
-   ]
-  },
-  {
-   "t": "2026-12-10T18:26:24+00:00",
-   "s": "Al Jazeera",
-   "h": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-   "u": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-10T16:23:31+00:00",
-   "s": "The Guardian",
-   "h": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-   "u": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-10T14:00:30+00:00",
-   "s": "The Guardian",
-   "h": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
-   "u": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-10T13:44:50+00:00",
-   "s": "BBC World",
-   "h": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-   "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   }
  ]
