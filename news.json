@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-16T23:45:23.918471+00:00",
+ "updated": "2026-12-17T04:39:47.618291+00:00",
  "items": [
+  {
+   "t": "2026-12-17T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-16T23:52:44+00:00",
+   "s": "Al Jazeera",
+   "h": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+   "c": [
+    "sah"
+   ]
+  },
   {
    "t": "2026-12-16T22:32:00+00:00",
    "s": "Al Jazeera",
@@ -994,78 +1013,6 @@
    "s": "The Guardian",
    "h": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
    "u": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-10T04:08:43+00:00",
-   "s": "Al Jazeera",
-   "h": "Colombia’s president says drone missed him but killed a woman",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-10T04:07:08+00:00",
-   "s": "Al Jazeera",
-   "h": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-   "u": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-10T04:04:00+00:00",
-   "s": "DW",
-   "h": "Colombia president says he was targeted by drone strike",
-   "u": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-10T03:42:56+00:00",
-   "s": "Al Jazeera",
-   "h": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "u": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-10T02:05:53+00:00",
-   "s": "Al Jazeera",
-   "h": "Ukraine, US and Europe weigh peace talks with Russia",
-   "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-10T02:00:56+00:00",
-   "s": "Al Jazeera",
-   "h": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-   "u": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-10T00:28:17+00:00",
-   "s": "BBC World",
-   "h": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-   "u": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-10T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
    "c": [
     "irn"
    ]
