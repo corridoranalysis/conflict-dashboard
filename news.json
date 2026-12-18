@@ -1,11 +1,92 @@
 {
- "updated": "2026-12-18T09:09:14.246415+00:00",
+ "updated": "2026-12-18T17:22:43.403434+00:00",
  "items": [
   {
-   "t": "2026-12-18T08:07:32+00:00",
+   "t": "2026-12-18T17:17:44+00:00",
+   "s": "The Guardian",
+   "h": "Miliband warns US against renewing hostilities against Iran",
+   "u": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-18T16:17:39+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian strike sets wooden Ukrainian church ablaze",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T15:33:47+00:00",
+   "s": "Al Jazeera",
+   "h": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+   "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-18T15:16:26+00:00",
    "s": "BBC World",
-   "h": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T13:54:52+00:00",
+   "s": "Al Jazeera",
+   "h": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-18T13:38:16+00:00",
+   "s": "Al Jazeera",
+   "h": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-18T13:22:23+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "u": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T12:30:46+00:00",
+   "s": "Al Jazeera",
+   "h": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T12:17:57+00:00",
+   "s": "Al Jazeera",
+   "h": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "u": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-18T10:14:12+00:00",
+   "s": "The Guardian",
+   "h": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+   "u": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
    "c": [
     "ukr"
    ]
@@ -851,105 +932,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T16:43:48+00:00",
-   "s": "BBC World",
-   "h": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "u": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T16:40:42+00:00",
-   "s": "The Guardian",
-   "h": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-   "u": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T15:48:47+00:00",
-   "s": "The Guardian",
-   "h": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-   "u": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T13:57:00+00:00",
-   "s": "DW",
-   "h": "How strong is Hamas in Gaza after years of war?",
-   "u": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-11T13:24:53+00:00",
-   "s": "Al Jazeera",
-   "h": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-   "u": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-11T12:58:21+00:00",
-   "s": "Al Jazeera",
-   "h": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-   "u": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-11T12:00:00+00:00",
-   "s": "UN News",
-   "h": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-   "c": [
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-11T12:00:00+00:00",
-   "s": "UN News",
-   "h": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-11T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T10:26:24+00:00",
-   "s": "Al Jazeera",
-   "h": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-   "u": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T09:57:12+00:00",
-   "s": "Al Jazeera",
-   "h": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-   "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-   "c": [
-    "col"
    ]
   }
  ]
