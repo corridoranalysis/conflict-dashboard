@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T19:30:46.760305+00:00",
+ "updated": "2026-12-18T00:12:18.839436+00:00",
  "items": [
+  {
+   "t": "2026-12-17T21:58:47+00:00",
+   "s": "The Guardian",
+   "h": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+   "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-17T19:44:09+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran attacks most tankers in single day since start of war",
+   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2026-12-17T14:54:44+00:00",
    "s": "The Guardian",
@@ -932,42 +950,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
    "c": [
     "col"
-   ]
-  },
-  {
-   "t": "2026-12-10T21:37:53+00:00",
-   "s": "BBC World",
-   "h": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-   "u": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-10T21:23:28+00:00",
-   "s": "Al Jazeera",
-   "h": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-   "u": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-10T20:21:05+00:00",
-   "s": "BBC World",
-   "h": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "u": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "nga"
-   ]
-  },
-  {
-   "t": "2026-12-10T20:12:28+00:00",
-   "s": "Al Jazeera",
-   "h": "Women in Yemen face growing hardship as war rages on",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "c": [
-    "yem"
    ]
   }
  ]
