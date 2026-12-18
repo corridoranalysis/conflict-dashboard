@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T00:12:18.839436+00:00",
+ "updated": "2026-12-18T09:09:14.246415+00:00",
  "items": [
+  {
+   "t": "2026-12-18T08:07:32+00:00",
+   "s": "BBC World",
+   "h": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T07:20:47+00:00",
+   "s": "Al Jazeera",
+   "h": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
+   "c": [
+    "pak"
+   ]
+  },
+  {
+   "t": "2026-12-18T05:00:03+00:00",
+   "s": "The Guardian",
+   "h": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T00:17:57+00:00",
+   "s": "BBC World",
+   "h": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "u": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
   {
    "t": "2026-12-17T21:58:47+00:00",
    "s": "The Guardian",
@@ -912,42 +948,6 @@
    "s": "Al Jazeera",
    "h": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
    "u": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-11T08:53:06+00:00",
-   "s": "The Guardian",
-   "h": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-   "u": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-11T08:27:52+00:00",
-   "s": "Al Jazeera",
-   "h": "Battle against armed gangs leaves Haitian neighbourhood under siege",
-   "u": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
-   "c": [
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-11T06:44:48+00:00",
-   "s": "The Guardian",
-   "h": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-   "u": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-11T06:23:16+00:00",
-   "s": "The Guardian",
-   "h": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "u": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
    "c": [
     "col"
    ]
