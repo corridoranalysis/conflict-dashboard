@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-18T21:35:52.940852+00:00",
+ "updated": "2026-12-19T03:52:13.864566+00:00",
  "items": [
+  {
+   "t": "2026-12-19T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-18T23:24:58+00:00",
+   "s": "Al Jazeera",
+   "h": "Drones hit three ships off Romania, leaving one captain missing",
+   "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-18T21:45:15+00:00",
+   "s": "BBC World",
+   "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-18T20:06:49+00:00",
    "s": "Al Jazeera",
@@ -26,15 +53,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T18:22:59+00:00",
-   "s": "BBC World",
-   "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -913,34 +931,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-12T00:00:40+00:00",
-   "s": "Al Jazeera",
-   "h": "Somali military helicopter crash kills 13",
-   "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
-   "c": [
-    "som"
-   ]
-  },
-  {
-   "t": "2026-12-12T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-   "c": [
-    "irn",
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-11T22:21:56+00:00",
-   "s": "BBC World",
-   "h": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   }
  ]
