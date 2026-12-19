@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-19T16:30:30.294123+00:00",
+ "updated": "2026-12-19T20:52:50.252465+00:00",
  "items": [
+  {
+   "t": "2026-12-19T20:02:06+00:00",
+   "s": "Al Jazeera",
+   "h": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-19T18:33:48+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "u": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-19T17:20:20+00:00",
+   "s": "Al Jazeera",
+   "h": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-19T17:19:35+00:00",
+   "s": "Al Jazeera",
+   "h": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-19T16:49:00+00:00",
+   "s": "DW",
+   "h": "Sudan war still world's largest humanitarian crisis",
+   "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "sdn"
+   ]
+  },
   {
    "t": "2026-12-19T15:59:59+00:00",
    "s": "BBC World",
@@ -223,6 +268,15 @@
    "s": "Al Jazeera",
    "h": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
    "u": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-18T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169035",
    "c": [
     "gaza"
    ]
@@ -959,33 +1013,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-12T20:46:00+00:00",
-   "s": "DW",
-   "h": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
-   "u": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-12T20:15:54+00:00",
-   "s": "The Guardian",
-   "h": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-   "u": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-12T16:35:24+00:00",
-   "s": "The Guardian",
-   "h": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-   "u": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-   "c": [
-    "gaza"
    ]
   }
  ]
