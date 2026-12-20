@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-20T03:39:46.711932+00:00",
+ "updated": "2026-12-20T11:38:10.466623+00:00",
  "items": [
+  {
+   "t": "2026-12-20T10:01:03+00:00",
+   "s": "Al Jazeera",
+   "h": "War and poverty put pregnant women’s lives at risk in Yemen",
+   "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-20T09:24:33+00:00",
+   "s": "Al Jazeera",
+   "h": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
   {
    "t": "2026-12-20T01:12:41+00:00",
    "s": "Al Jazeera",
@@ -1003,15 +1021,6 @@
    "u": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
    "c": [
     "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-13T06:48:00+00:00",
-   "s": "DW",
-   "h": "Ukrainian steel town in dire straits as Russia's war grinds on",
-   "u": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
    ]
   }
  ]
