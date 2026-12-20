@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T23:43:10.384744+00:00",
+ "updated": "2026-12-20T03:39:46.711932+00:00",
  "items": [
+  {
+   "t": "2026-12-20T01:12:41+00:00",
+   "s": "Al Jazeera",
+   "h": "Why are US servicemen leaving the military?",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-20T00:00:26+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2026-12-19T20:02:06+00:00",
    "s": "Al Jazeera",
@@ -994,16 +1012,6 @@
    "u": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-13T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-   "c": [
-    "irn",
-    "gaza"
    ]
   }
  ]
