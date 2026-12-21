@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-20T21:05:04.778534+00:00",
+ "updated": "2026-12-21T03:57:00.825208+00:00",
  "items": [
+  {
+   "t": "2026-12-21T02:25:07+00:00",
+   "s": "Al Jazeera",
+   "h": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-21T02:00:16+00:00",
+   "s": "The Guardian",
+   "h": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+   "u": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+   "c": [
+    "irn",
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-21T00:51:23+00:00",
+   "s": "Al Jazeera",
+   "h": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-21T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-20T23:32:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-20T22:19:15+00:00",
+   "s": "BBC World",
+   "h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-20T20:47:08+00:00",
    "s": "Al Jazeera",
@@ -62,15 +117,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-20T15:50:30+00:00",
-   "s": "BBC World",
-   "h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1064,43 +1110,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-14T03:52:09+00:00",
-   "s": "Al Jazeera",
-   "h": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-14T01:18:38+00:00",
-   "s": "BBC World",
-   "h": "Burnham will call out Putin if he joins G20 via video",
-   "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-14T00:05:57+00:00",
-   "s": "Al Jazeera",
-   "h": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-   "u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-   "c": [
-    "irn",
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-14T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-   "c": [
-    "irn"
    ]
   }
  ]
