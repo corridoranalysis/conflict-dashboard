@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-21T03:57:00.825208+00:00",
+ "updated": "2026-12-21T14:14:04.706522+00:00",
  "items": [
+  {
+   "t": "2026-12-21T13:49:18+00:00",
+   "s": "The Guardian",
+   "h": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "u": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-21T12:12:28+00:00",
+   "s": "Al Jazeera",
+   "h": "French FM enters Gaza, calls on Israel to lift blockade",
+   "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-21T11:59:08+00:00",
+   "s": "Al Jazeera",
+   "h": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+   "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-21T09:47:43+00:00",
+   "s": "Al Jazeera",
+   "h": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-21T09:41:29+00:00",
+   "s": "BBC World",
+   "h": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-21T06:00:26+00:00",
+   "s": "The Guardian",
+   "h": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "u": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-21T05:29:11+00:00",
+   "s": "BBC World",
+   "h": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "drc"
+   ]
+  },
   {
    "t": "2026-12-21T02:25:07+00:00",
    "s": "Al Jazeera",
@@ -45,15 +108,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
    "c": [
     "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-20T22:19:15+00:00",
-   "s": "BBC World",
-   "h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1046,70 +1100,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
    "c": [
     "col"
-   ]
-  },
-  {
-   "t": "2026-12-14T14:07:45+00:00",
-   "s": "The Guardian",
-   "h": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-   "u": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-14T12:00:00+00:00",
-   "s": "UN News",
-   "h": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-   "c": [
-    "ukr",
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-14T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Security Council LIVE: Ukraine under fire",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-14T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-14T09:57:54+00:00",
-   "s": "The Guardian",
-   "h": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-   "u": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-   "c": [
-    "som"
-   ]
-  },
-  {
-   "t": "2026-12-14T05:35:32+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran claims drone attack on Kuwaiti airbase",
-   "u": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-14T05:00:25+00:00",
-   "s": "The Guardian",
-   "h": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "u": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-   "c": [
-    "yem"
    ]
   }
  ]
