@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-21T14:14:04.706522+00:00",
+ "updated": "2026-12-21T22:22:59.976099+00:00",
  "items": [
+  {
+   "t": "2026-12-21T19:58:49+00:00",
+   "s": "BBC World",
+   "h": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-21T19:35:52+00:00",
+   "s": "Al Jazeera",
+   "h": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-21T18:35:49+00:00",
+   "s": "BBC World",
+   "h": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-21T18:26:21+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-21T17:32:06+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan gold mine collapse kills at least 30 people",
+   "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-21T16:08:03+00:00",
+   "s": "Al Jazeera",
+   "h": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-21T16:01:21+00:00",
+   "s": "Al Jazeera",
+   "h": "At least three killed after Israel shells UNRWA building in Gaza",
+   "u": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-21T15:48:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-21T14:31:15+00:00",
+   "s": "The Guardian",
+   "h": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "u": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "c": [
+    "gaza"
+   ]
+  },
   {
    "t": "2026-12-21T13:49:18+00:00",
    "s": "The Guardian",
@@ -17,6 +98,25 @@
    "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
    "c": [
     "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-21T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "c": [
+    "ukr",
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-21T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "c": [
+    "sdn"
    ]
   },
   {
@@ -234,6 +334,15 @@
    "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
    "c": [
     "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-20T12:00:00+00:00",
+   "s": "UN News",
+   "h": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "c": [
+    "drc"
    ]
   },
   {
@@ -1055,51 +1164,6 @@
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-14T22:21:49+00:00",
-   "s": "Al Jazeera",
-   "h": "US lawmakers, advocates push for reforms to prevent military suicides",
-   "u": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-14T18:16:02+00:00",
-   "s": "BBC World",
-   "h": "At least 13 killed in armed attack in Colombia, president says",
-   "u": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "col"
-   ]
-  },
-  {
-   "t": "2026-12-14T16:03:02+00:00",
-   "s": "BBC World",
-   "h": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-14T15:35:35+00:00",
-   "s": "The Guardian",
-   "h": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-14T14:34:54+00:00",
-   "s": "The Guardian",
-   "h": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-   "u": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-   "c": [
-    "col"
    ]
   }
  ]
