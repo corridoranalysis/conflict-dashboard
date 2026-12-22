@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-22T13:29:06.210738+00:00",
+ "updated": "2026-12-22T20:40:40.259077+00:00",
  "items": [
+  {
+   "t": "2026-12-22T20:04:03+00:00",
+   "s": "BBC World",
+   "h": "What we know about Ukraine's new ballistic missile",
+   "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-22T19:40:30+00:00",
+   "s": "Al Jazeera",
+   "h": "Can the war in Sudan widen into a regional conflict?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-22T19:39:23+00:00",
+   "s": "Al Jazeera",
+   "h": "Jerusalem Daily: French FM visits Gaza crossing",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T18:01:51+00:00",
+   "s": "The Guardian",
+   "h": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "u": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T17:38:10+00:00",
+   "s": "BBC World",
+   "h": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "sah",
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-22T17:15:14+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli attacks kill five Palestinians across Gaza",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T17:11:51+00:00",
+   "s": "BBC World",
+   "h": "Houthis and Yemen government trade blame after strike kills 17",
+   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-22T17:11:27+00:00",
+   "s": "The Guardian",
+   "h": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+   "u": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T16:42:00+00:00",
+   "s": "DW",
+   "h": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+   "u": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-22T16:35:18+00:00",
+   "s": "Al Jazeera",
+   "h": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "u": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T15:18:27+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-22T15:06:08+00:00",
+   "s": "Al Jazeera",
+   "h": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-22T14:39:00+00:00",
+   "s": "DW",
+   "h": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T13:58:00+00:00",
+   "s": "DW",
+   "h": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T13:27:25+00:00",
+   "s": "The Guardian",
+   "h": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "u": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2026-12-22T13:00:55+00:00",
    "s": "Al Jazeera",
@@ -38,6 +174,15 @@
    ]
   },
   {
+   "t": "2026-12-22T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
    "t": "2026-12-22T11:41:12+00:00",
    "s": "The Guardian",
    "h": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
@@ -45,16 +190,6 @@
    "c": [
     "irn",
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-22T11:40:09+00:00",
-   "s": "BBC World",
-   "h": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "sah",
-    "nga"
    ]
   },
   {
@@ -1211,33 +1346,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-15T17:32:27+00:00",
-   "s": "BBC World",
-   "h": "UN decries Haiti raids that killed nearly 300 people",
-   "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-15T14:46:47+00:00",
-   "s": "BBC World",
-   "h": "Israel and EU's top diplomats promise to repair strained relations",
-   "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-15T13:59:12+00:00",
-   "s": "The Guardian",
-   "h": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-   "u": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-   "c": [
-    "hti"
    ]
   }
  ]
