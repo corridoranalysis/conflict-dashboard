@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-21T22:22:59.976099+00:00",
+ "updated": "2026-12-22T05:33:44.386261+00:00",
  "items": [
   {
-   "t": "2026-12-21T19:58:49+00:00",
+   "t": "2026-12-22T02:17:27+00:00",
+   "s": "Al Jazeera",
+   "h": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-22T00:20:07+00:00",
+   "s": "Al Jazeera",
+   "h": "Sirens sound as Kuwait comes under Iranian attack",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-21T23:38:01+00:00",
+   "s": "Al Jazeera",
+   "h": "Iraq condemns drone strike amid suspicion of assassination",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-21T23:35:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-21T22:44:35+00:00",
    "s": "BBC World",
    "h": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
    "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
@@ -1108,60 +1153,6 @@
    "s": "The Guardian",
    "h": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
    "u": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-15T05:27:07+00:00",
-   "s": "The Guardian",
-   "h": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
-   "u": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-15T05:00:12+00:00",
-   "s": "The Guardian",
-   "h": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-   "u": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-15T04:15:13+00:00",
-   "s": "BBC World",
-   "h": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-15T02:22:15+00:00",
-   "s": "Al Jazeera",
-   "h": "Israel strikes Lebanon in first attack under new Eisenkot government",
-   "u": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-15T00:33:48+00:00",
-   "s": "Al Jazeera",
-   "h": "Houthis claim dozens killed in Saudi-led strike on prison",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-15T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
    "c": [
     "irn"
    ]
