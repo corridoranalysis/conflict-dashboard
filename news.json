@@ -1,13 +1,103 @@
 {
- "updated": "2026-12-23T09:33:40.396307+00:00",
+ "updated": "2026-12-23T18:39:16.146023+00:00",
  "items": [
   {
-   "t": "2026-12-23T09:23:59+00:00",
+   "t": "2026-12-23T18:21:04+00:00",
    "s": "BBC World",
-   "h": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "h": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T17:21:09+00:00",
+   "s": "The Guardian",
+   "h": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T16:12:28+00:00",
+   "s": "The Guardian",
+   "h": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "u": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-23T15:43:05+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran’s strategy for a wider war and building economic resilience",
+   "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-23T15:03:08+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T14:22:17+00:00",
+   "s": "The Guardian",
+   "h": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-23T14:15:00+00:00",
+   "s": "DW",
+   "h": "Pakistan's mineral ambitions hampered by division, violence",
+   "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "pak"
+   ]
+  },
+  {
+   "t": "2026-12-23T14:08:12+00:00",
+   "s": "BBC World",
+   "h": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T13:41:00+00:00",
+   "s": "DW",
+   "h": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-23T12:38:02+00:00",
+   "s": "The Guardian",
+   "h": "Outcry as Mexican vampire author charged with inciting real-life murder",
+   "u": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+   "c": [
+    "mex"
+   ]
+  },
+  {
+   "t": "2026-12-23T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "c": [
+    "sdn"
    ]
   },
   {
@@ -26,15 +116,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T07:49:01+00:00",
-   "s": "The Guardian",
-   "h": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1265,87 +1346,6 @@
    "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T16:31:39+00:00",
-   "s": "The Guardian",
-   "h": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-   "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-16T16:15:23+00:00",
-   "s": "Al Jazeera",
-   "h": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-16T14:31:00+00:00",
-   "s": "DW",
-   "h": "Iran: How war and poverty are militarizing classrooms",
-   "u": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-16T14:22:58+00:00",
-   "s": "BBC World",
-   "h": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T14:04:07+00:00",
-   "s": "Al Jazeera",
-   "h": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T13:09:47+00:00",
-   "s": "Al Jazeera",
-   "h": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-16T12:36:18+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran says it has begun to break the US naval blockade: What are its options?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-16T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Ukraine: War and cold forced nearly 4 million to flee",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-   "c": [
-    "hti"
    ]
   }
  ]
