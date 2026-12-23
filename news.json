@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-23T01:01:36.110358+00:00",
+ "updated": "2026-12-23T09:33:40.396307+00:00",
  "items": [
+  {
+   "t": "2026-12-23T09:23:59+00:00",
+   "s": "BBC World",
+   "h": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T08:33:21+00:00",
+   "s": "Al Jazeera",
+   "h": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+   "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-23T07:55:25+00:00",
+   "s": "Al Jazeera",
+   "h": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-23T07:49:01+00:00",
+   "s": "The Guardian",
+   "h": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T06:02:00+00:00",
+   "s": "DW",
+   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T05:14:58+00:00",
+   "s": "Al Jazeera",
+   "h": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T01:08:42+00:00",
+   "s": "Al Jazeera",
+   "h": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
   {
    "t": "2026-12-23T00:18:25+00:00",
    "s": "Al Jazeera",
@@ -17,15 +80,6 @@
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-22T21:33:45+00:00",
-   "s": "The Guardian",
-   "h": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -53,15 +107,6 @@
    "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-22T20:38:00+00:00",
-   "s": "DW",
-   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1301,51 +1346,6 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169018",
    "c": [
     "hti"
-   ]
-  },
-  {
-   "t": "2026-12-16T02:59:30+00:00",
-   "s": "The Guardian",
-   "h": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T02:34:59+00:00",
-   "s": "BBC World",
-   "h": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T02:09:22+00:00",
-   "s": "Al Jazeera",
-   "h": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T01:56:16+00:00",
-   "s": "Al Jazeera",
-   "h": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-   "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-   "c": [
-    "pak"
-   ]
-  },
-  {
-   "t": "2026-12-16T01:35:40+00:00",
-   "s": "Al Jazeera",
-   "h": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "c": [
-    "ukr"
    ]
   }
  ]
