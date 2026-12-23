@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-22T20:40:40.259077+00:00",
+ "updated": "2026-12-23T01:01:36.110358+00:00",
  "items": [
+  {
+   "t": "2026-12-23T00:18:25+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T21:33:45+00:00",
+   "s": "The Guardian",
+   "h": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-22T21:32:03+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-22T20:57:23+00:00",
+   "s": "Al Jazeera",
+   "h": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-22T20:41:00+00:00",
+   "s": "DW",
+   "h": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T20:38:00+00:00",
+   "s": "DW",
+   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-22T20:04:03+00:00",
    "s": "BBC World",
@@ -31,7 +94,7 @@
   {
    "t": "2026-12-22T18:01:51+00:00",
    "s": "The Guardian",
-   "h": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "h": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
    "u": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
    "c": [
     "gaza"
@@ -93,15 +156,6 @@
    ]
   },
   {
-   "t": "2026-12-22T15:18:27+00:00",
-   "s": "BBC World",
-   "h": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
    "t": "2026-12-22T15:06:08+00:00",
    "s": "Al Jazeera",
    "h": "US approves $12bn ballistic warning system sale to Saudi Arabia",
@@ -117,15 +171,6 @@
    "u": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-22T13:58:00+00:00",
-   "s": "DW",
-   "h": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "u": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "gaza"
    ]
   },
   {
@@ -180,6 +225,15 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169046",
    "c": [
     "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-22T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -1290,60 +1344,6 @@
    "s": "Al Jazeera",
    "h": "Trump criticises Zelenskyy, talks China AI in final G20 address",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-16T00:11:02+00:00",
-   "s": "Al Jazeera",
-   "h": "How is Sudan’s war testing regional alliances?",
-   "u": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-16T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-15T23:22:31+00:00",
-   "s": "Al Jazeera",
-   "h": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-15T21:45:45+00:00",
-   "s": "Al Jazeera",
-   "h": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-15T21:32:38+00:00",
-   "s": "BBC World",
-   "h": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-15T21:00:08+00:00",
-   "s": "The Guardian",
-   "h": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-   "u": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
    "c": [
     "ukr"
    ]
