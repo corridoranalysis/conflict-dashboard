@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-24T01:09:57.742207+00:00",
+ "updated": "2026-12-24T09:50:33.607756+00:00",
  "items": [
+  {
+   "t": "2026-12-24T09:49:09+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T09:21:48+00:00",
+   "s": "The Guardian",
+   "h": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "u": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T08:44:03+00:00",
+   "s": "BBC World",
+   "h": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T08:25:13+00:00",
+   "s": "Al Jazeera",
+   "h": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T06:46:27+00:00",
+   "s": "Al Jazeera",
+   "h": "Why I find little comfort in the Christmas truce in Ukraine",
+   "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T05:45:04+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T05:02:56+00:00",
+   "s": "The Guardian",
+   "h": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "u": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T04:36:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-24T02:10:17+00:00",
+   "s": "Al Jazeera",
+   "h": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+   "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T01:12:41+00:00",
+   "s": "Al Jazeera",
+   "h": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "c": [
+    "som"
+   ]
+  },
   {
    "t": "2026-12-24T00:00:00+00:00",
    "s": "Al Jazeera",
@@ -72,15 +162,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T19:28:27+00:00",
-   "s": "The Guardian",
-   "h": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "u": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1347,42 +1428,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-17T08:28:33+00:00",
-   "s": "Al Jazeera",
-   "h": "US House rejects $1.15 trillion defence bill for third time",
-   "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T08:09:15+00:00",
-   "s": "Al Jazeera",
-   "h": "Lebanon: Restoring sovereignty and securing justice",
-   "u": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-17T07:49:26+00:00",
-   "s": "Al Jazeera",
-   "h": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-17T07:00:07+00:00",
-   "s": "The Guardian",
-   "h": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-   "u": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-   "c": [
-    "ukr"
    ]
   }
  ]
