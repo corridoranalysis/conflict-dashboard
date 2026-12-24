@@ -1,8 +1,90 @@
 {
- "updated": "2026-12-23T18:39:16.146023+00:00",
+ "updated": "2026-12-24T01:09:57.742207+00:00",
  "items": [
   {
-   "t": "2026-12-23T18:21:04+00:00",
+   "t": "2026-12-24T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-23T23:54:02+00:00",
+   "s": "BBC World",
+   "h": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T23:37:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "c": [
+    "mmr"
+   ]
+  },
+  {
+   "t": "2026-12-23T23:23:27+00:00",
+   "s": "Al Jazeera",
+   "h": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T20:45:07+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T20:42:49+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+   "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T20:29:35+00:00",
+   "s": "Al Jazeera",
+   "h": "Is Iran’s influence in the Middle East waning?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-23T20:01:07+00:00",
+   "s": "Al Jazeera",
+   "h": "‘Toyflation’ hits Christmas gift prices in US",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-23T19:28:27+00:00",
+   "s": "The Guardian",
+   "h": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "u": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-23T18:43:15+00:00",
    "s": "BBC World",
    "h": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -67,7 +149,7 @@
   {
    "t": "2026-12-23T14:08:12+00:00",
    "s": "BBC World",
-   "h": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "h": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
    "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
@@ -80,6 +162,15 @@
    "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
    "c": [
     "drc"
+   ]
+  },
+  {
+   "t": "2026-12-23T13:17:00+00:00",
+   "s": "DW",
+   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -101,6 +192,16 @@
    ]
   },
   {
+   "t": "2026-12-23T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+   "c": [
+    "ukr",
+    "hti"
+   ]
+  },
+  {
    "t": "2026-12-23T08:33:21+00:00",
    "s": "Al Jazeera",
    "h": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
@@ -116,15 +217,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T06:02:00+00:00",
-   "s": "DW",
-   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1289,61 +1381,6 @@
    "s": "The Guardian",
    "h": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
    "u": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-17T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-   "c": [
-    "irn",
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-16T23:52:44+00:00",
-   "s": "Al Jazeera",
-   "h": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-   "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-   "c": [
-    "sah"
-   ]
-  },
-  {
-   "t": "2026-12-16T22:32:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-16T21:04:10+00:00",
-   "s": "Al Jazeera",
-   "h": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-16T20:48:09+00:00",
-   "s": "The Guardian",
-   "h": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-   "u": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-16T20:36:00+00:00",
-   "s": "DW",
-   "h": "Ukraine wants to boost mobilization despite war fatigue",
-   "u": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
    "c": [
     "ukr"
    ]
