@@ -1,22 +1,76 @@
 {
- "updated": "2026-12-24T09:50:33.607756+00:00",
+ "updated": "2026-12-24T18:18:27.730236+00:00",
  "items": [
   {
-   "t": "2026-12-24T09:49:09+00:00",
+   "t": "2026-12-24T17:38:04+00:00",
+   "s": "Al Jazeera",
+   "h": "Yemen’s children take on the burden of feeding families as war rages",
+   "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-24T17:14:35+00:00",
+   "s": "BBC World",
+   "h": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T14:36:36+00:00",
+   "s": "Al Jazeera",
+   "h": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+   "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T14:06:53+00:00",
    "s": "The Guardian",
-   "h": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "h": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
    "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
    "c": [
     "ukr"
    ]
   },
   {
-   "t": "2026-12-24T09:21:48+00:00",
+   "t": "2026-12-24T13:52:43+00:00",
    "s": "The Guardian",
-   "h": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "h": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
    "u": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T12:52:12+00:00",
+   "s": "BBC World",
+   "h": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T12:22:55+00:00",
+   "s": "BBC World",
+   "h": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "u": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T12:00:00+00:00",
+   "s": "UN News",
+   "h": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "c": [
+    "sdn"
    ]
   },
   {
@@ -99,15 +153,6 @@
    "c": [
     "irn",
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-23T23:54:02+00:00",
-   "s": "BBC World",
-   "h": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1356,78 +1401,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T14:54:44+00:00",
-   "s": "The Guardian",
-   "h": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-   "u": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-17T14:54:00+00:00",
-   "s": "DW",
-   "h": "ECB raises interest rates again amid Iran war energy inflation",
-   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T14:47:50+00:00",
-   "s": "Al Jazeera",
-   "h": "US Air Force officer first to be discharged for opposing Iran war",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-17T12:00:00+00:00",
-   "s": "UN News",
-   "h": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-17T11:53:15+00:00",
-   "s": "The Guardian",
-   "h": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
-   "u": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T11:44:57+00:00",
-   "s": "Al Jazeera",
-   "h": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-   "u": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-17T10:20:38+00:00",
-   "s": "Al Jazeera",
-   "h": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "u": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "c": [
-    "yem"
    ]
   }
  ]
