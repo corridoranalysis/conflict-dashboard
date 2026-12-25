@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-24T18:18:27.730236+00:00",
+ "updated": "2026-12-25T01:04:39.461025+00:00",
  "items": [
+  {
+   "t": "2026-12-25T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-24T20:56:02+00:00",
+   "s": "BBC World",
+   "h": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T19:53:56+00:00",
+   "s": "BBC World",
+   "h": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-24T19:36:19+00:00",
+   "s": "Al Jazeera",
+   "h": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-24T18:01:52+00:00",
+   "s": "Al Jazeera",
+   "h": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
   {
    "t": "2026-12-24T17:38:04+00:00",
    "s": "Al Jazeera",
@@ -71,6 +116,15 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169070",
    "c": [
     "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-24T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -1374,33 +1428,6 @@
    "u": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T00:17:57+00:00",
-   "s": "BBC World",
-   "h": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-   "u": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "nga"
-   ]
-  },
-  {
-   "t": "2026-12-17T21:58:47+00:00",
-   "s": "The Guardian",
-   "h": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-   "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-17T19:44:09+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran attacks most tankers in single day since start of war",
-   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "c": [
-    "irn"
    ]
   }
  ]
