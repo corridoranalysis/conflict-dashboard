@@ -1,13 +1,114 @@
 {
- "updated": "2026-12-25T09:53:10.093610+00:00",
+ "updated": "2026-12-25T18:19:22.025220+00:00",
  "items": [
   {
-   "t": "2026-12-25T09:02:53+00:00",
+   "t": "2026-12-25T17:57:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Stampede at Nigeria Christmas charity event kills 19",
+   "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-25T17:51:58+00:00",
+   "s": "Al Jazeera",
+   "h": "Air attack kills two at Yemen fuel port",
+   "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-25T14:57:53+00:00",
+   "s": "The Guardian",
+   "h": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "u": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+   "c": [
+    "ukr",
+    "gaza",
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-25T13:23:27+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia says ceasefire holding as both sides report thousands of violations",
+   "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T13:03:48+00:00",
    "s": "BBC World",
-   "h": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "h": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T12:05:58+00:00",
+   "s": "Al Jazeera",
+   "h": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-25T12:05:27+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-25T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Yemen: Women forced into roadside births amid funding cuts",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-25T11:58:39+00:00",
+   "s": "The Guardian",
+   "h": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "u": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T11:32:57+00:00",
+   "s": "Al Jazeera",
+   "h": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-25T10:04:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-25T09:54:06+00:00",
+   "s": "Al Jazeera",
+   "h": "Israel finds its military most likely killed captive soldier in Gaza",
+   "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
    ]
   },
   {
@@ -89,6 +190,15 @@
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
    "c": [
     "irn"
+   ]
+  },
+  {
+   "t": "2026-12-24T23:14:26+00:00",
+   "s": "BBC World",
+   "h": "DR Congo floods kill at least 115 in Kinshasa",
+   "u": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "drc"
    ]
   },
   {
@@ -1392,96 +1502,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T17:17:44+00:00",
-   "s": "The Guardian",
-   "h": "Miliband warns US against renewing hostilities against Iran",
-   "u": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-18T16:17:39+00:00",
-   "s": "Al Jazeera",
-   "h": "Russian strike sets wooden Ukrainian church ablaze",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T15:33:47+00:00",
-   "s": "Al Jazeera",
-   "h": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-   "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-18T13:54:52+00:00",
-   "s": "Al Jazeera",
-   "h": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T13:38:16+00:00",
-   "s": "Al Jazeera",
-   "h": "Why Iran is demanding compensation from five Arab countries over Iran war",
-   "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-18T13:22:23+00:00",
-   "s": "The Guardian",
-   "h": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-   "u": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T12:30:46+00:00",
-   "s": "Al Jazeera",
-   "h": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-   "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T12:17:57+00:00",
-   "s": "Al Jazeera",
-   "h": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-   "u": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T10:14:12+00:00",
-   "s": "The Guardian",
-   "h": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-   "u": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-   "c": [
-    "ukr"
    ]
   }
  ]
