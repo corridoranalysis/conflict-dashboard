@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-25T01:04:39.461025+00:00",
+ "updated": "2026-12-25T09:53:10.093610+00:00",
  "items": [
+  {
+   "t": "2026-12-25T09:02:53+00:00",
+   "s": "BBC World",
+   "h": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T07:26:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T06:47:54+00:00",
+   "s": "Al Jazeera",
+   "h": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-25T05:47:58+00:00",
+   "s": "Al Jazeera",
+   "h": "A Ukrainian soldier prays for peace on Christmas",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T05:28:55+00:00",
+   "s": "Al Jazeera",
+   "h": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-25T03:58:01+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T03:45:37+00:00",
+   "s": "Al Jazeera",
+   "h": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-25T03:31:33+00:00",
+   "s": "Al Jazeera",
+   "h": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "u": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-25T02:59:32+00:00",
+   "s": "The Guardian",
+   "h": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+   "u": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-25T00:00:00+00:00",
    "s": "Al Jazeera",
@@ -78,15 +159,6 @@
    "s": "The Guardian",
    "h": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
    "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T13:52:43+00:00",
-   "s": "The Guardian",
-   "h": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-   "u": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "c": [
     "ukr"
    ]
@@ -1408,24 +1480,6 @@
    "s": "The Guardian",
    "h": "Japan announces record defence spending as it tells citizens to prepare for conflict",
    "u": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T07:20:47+00:00",
-   "s": "Al Jazeera",
-   "h": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-   "c": [
-    "pak"
-   ]
-  },
-  {
-   "t": "2026-12-18T05:00:03+00:00",
-   "s": "The Guardian",
-   "h": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
    "c": [
     "ukr"
    ]
