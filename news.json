@@ -1,6 +1,88 @@
 {
- "updated": "2026-12-25T18:19:22.025220+00:00",
+ "updated": "2026-12-26T00:54:27.076912+00:00",
  "items": [
+  {
+   "t": "2026-12-26T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-25T23:21:36+00:00",
+   "s": "BBC World",
+   "h": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T22:54:57+00:00",
+   "s": "The Guardian",
+   "h": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "u": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T22:13:39+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-25T21:54:32+00:00",
+   "s": "The Guardian",
+   "h": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+   "u": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T20:18:38+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-25T20:12:52+00:00",
+   "s": "Al Jazeera",
+   "h": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-25T19:15:44+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli strikes leave widespread destruction across Gaza",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-25T18:18:20+00:00",
+   "s": "Al Jazeera",
+   "h": "How is Iran exporting oil despite the US naval blockade?",
+   "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2026-12-25T17:57:12+00:00",
    "s": "Al Jazeera",
@@ -13,7 +95,7 @@
   {
    "t": "2026-12-25T17:51:58+00:00",
    "s": "Al Jazeera",
-   "h": "Air attack kills two at Yemen fuel port",
+   "h": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
    "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
    "c": [
     "yem"
@@ -73,15 +155,6 @@
    "u": "https://news.un.org/feed/view/en/story/2026/12/1169056",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-25T11:58:39+00:00",
-   "s": "The Guardian",
-   "h": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-   "u": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1457,51 +1530,6 @@
    "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-19T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-18T23:24:58+00:00",
-   "s": "Al Jazeera",
-   "h": "Drones hit three ships off Romania, leaving one captain missing",
-   "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-18T20:06:49+00:00",
-   "s": "Al Jazeera",
-   "h": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-18T20:06:01+00:00",
-   "s": "Al Jazeera",
-   "h": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-   "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-18T18:23:18+00:00",
-   "s": "Al Jazeera",
-   "h": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-   "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-   "c": [
-    "gaza"
    ]
   }
  ]
