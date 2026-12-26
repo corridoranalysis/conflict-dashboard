@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-26T09:25:54.879155+00:00",
+ "updated": "2026-12-26T17:18:50.384913+00:00",
  "items": [
+  {
+   "t": "2026-12-26T16:23:08+00:00",
+   "s": "The Guardian",
+   "h": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "u": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-26T15:43:43+00:00",
+   "s": "Al Jazeera",
+   "h": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "u": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T15:27:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukrainian war widow joins border guards after husband’s death",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T15:19:58+00:00",
+   "s": "BBC World",
+   "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "sah",
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T14:39:23+00:00",
+   "s": "The Guardian",
+   "h": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "u": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T13:13:59+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-26T13:05:14+00:00",
+   "s": "BBC World",
+   "h": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T11:35:49+00:00",
+   "s": "Al Jazeera",
+   "h": "Ebola death toll surpasses 7,000 in DR Congo",
+   "u": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-26T10:48:00+00:00",
+   "s": "DW",
+   "h": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "u": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-26T09:48:32+00:00",
+   "s": "Al Jazeera",
+   "h": "What’s happening along the Sudan-Ethiopia border?",
+   "u": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
   {
    "t": "2026-12-26T09:08:28+00:00",
    "s": "Al Jazeera",
@@ -11,31 +103,12 @@
    ]
   },
   {
-   "t": "2026-12-26T08:34:20+00:00",
-   "s": "BBC World",
-   "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "sah",
-    "nga"
-   ]
-  },
-  {
    "t": "2026-12-26T07:55:15+00:00",
    "s": "Al Jazeera",
    "h": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
    "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
    "c": [
     "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-26T07:32:20+00:00",
-   "s": "BBC World",
-   "h": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -55,15 +128,6 @@
    "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-26T05:10:34+00:00",
-   "s": "The Guardian",
-   "h": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "u": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1486,97 +1550,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-19T16:49:00+00:00",
-   "s": "DW",
-   "h": "Sudan war still world's largest humanitarian crisis",
-   "u": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-19T15:59:59+00:00",
-   "s": "BBC World",
-   "h": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-19T15:45:05+00:00",
-   "s": "Al Jazeera",
-   "h": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-19T14:07:34+00:00",
-   "s": "Al Jazeera",
-   "h": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-19T14:00:39+00:00",
-   "s": "The Guardian",
-   "h": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-19T13:33:31+00:00",
-   "s": "Al Jazeera",
-   "h": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-   "u": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-19T13:21:25+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-   "u": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-19T12:10:09+00:00",
-   "s": "Al Jazeera",
-   "h": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-   "c": [
-    "irn",
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-19T11:20:58+00:00",
-   "s": "Al Jazeera",
-   "h": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-19T10:35:14+00:00",
-   "s": "Al Jazeera",
-   "h": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-   "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-   "c": [
-    "gaza"
    ]
   }
  ]
