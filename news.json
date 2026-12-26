@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T17:18:50.384913+00:00",
+ "updated": "2026-12-26T21:23:22.308142+00:00",
  "items": [
+  {
+   "t": "2026-12-26T20:45:16+00:00",
+   "s": "BBC World",
+   "h": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T19:03:59+00:00",
+   "s": "BBC World",
+   "h": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "u": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-26T18:44:12+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T17:54:47+00:00",
+   "s": "Al Jazeera",
+   "h": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
   {
    "t": "2026-12-26T16:23:08+00:00",
    "s": "The Guardian",
@@ -51,7 +87,7 @@
   {
    "t": "2026-12-26T13:13:59+00:00",
    "s": "Al Jazeera",
-   "h": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "h": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
    "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "c": [
     "gaza"
@@ -60,7 +96,7 @@
   {
    "t": "2026-12-26T13:05:14+00:00",
    "s": "BBC World",
-   "h": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "h": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
@@ -1514,42 +1550,6 @@
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-19T20:02:06+00:00",
-   "s": "Al Jazeera",
-   "h": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-19T18:33:48+00:00",
-   "s": "The Guardian",
-   "h": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "u": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-19T17:20:20+00:00",
-   "s": "Al Jazeera",
-   "h": "Gaza family mourns mother and daughter killed in Israeli strike",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-19T17:19:35+00:00",
-   "s": "Al Jazeera",
-   "h": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "c": [
-    "yem"
    ]
   }
  ]
