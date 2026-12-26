@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-26T00:54:27.076912+00:00",
+ "updated": "2026-12-26T09:25:54.879155+00:00",
  "items": [
+  {
+   "t": "2026-12-26T09:08:28+00:00",
+   "s": "Al Jazeera",
+   "h": "Chad says 56 soldiers killed in Boko Haram attack",
+   "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T08:34:20+00:00",
+   "s": "BBC World",
+   "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "sah",
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T07:55:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-26T07:32:20+00:00",
+   "s": "BBC World",
+   "h": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T07:15:27+00:00",
+   "s": "The Guardian",
+   "h": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "c": [
+    "sah",
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-26T06:26:45+00:00",
+   "s": "Al Jazeera",
+   "h": "War and inflation define uncertain future prospects for Iranians",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-26T05:10:34+00:00",
+   "s": "The Guardian",
+   "h": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "u": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T03:26:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-26T02:48:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Families in DR Congo grieve over Christmas after deadly floods",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
   {
    "t": "2026-12-26T00:00:00+00:00",
    "s": "Al Jazeera",
@@ -9,15 +92,6 @@
    "c": [
     "irn",
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-25T23:21:36+00:00",
-   "s": "BBC World",
-   "h": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1503,33 +1577,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
    "c": [
     "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-19T08:11:10+00:00",
-   "s": "Al Jazeera",
-   "h": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-   "u": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-19T06:52:02+00:00",
-   "s": "Al Jazeera",
-   "h": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-   "u": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-19T05:13:33+00:00",
-   "s": "BBC World",
-   "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   }
  ]
