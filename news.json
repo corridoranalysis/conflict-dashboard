@@ -1,13 +1,131 @@
 {
- "updated": "2026-12-27T12:40:07.551219+00:00",
+ "updated": "2026-12-27T19:26:21.283110+00:00",
  "items": [
   {
-   "t": "2026-12-27T12:36:21+00:00",
+   "t": "2026-12-27T18:18:58+00:00",
+   "s": "The Guardian",
+   "h": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "u": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T18:04:36+00:00",
+   "s": "Al Jazeera",
+   "h": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-27T17:51:10+00:00",
    "s": "BBC World",
-   "h": "Hezbollah's top military commander killed in Israeli air strike",
+   "h": "Funeral held for Hezbollah commander killed in Israeli strike",
    "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "c": [
     "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:48:23+00:00",
+   "s": "The Guardian",
+   "h": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:40:24+00:00",
+   "s": "BBC World",
+   "h": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "u": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:36:01+00:00",
+   "s": "Al Jazeera",
+   "h": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:31:03+00:00",
+   "s": "Al Jazeera",
+   "h": "Gaza’s displaced children share their wishes for 2027",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:30:35+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian attacks kill at least 13 across Ukraine",
+   "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-27T16:17:30+00:00",
+   "s": "Al Jazeera",
+   "h": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T15:06:02+00:00",
+   "s": "Al Jazeera",
+   "h": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-27T15:00:43+00:00",
+   "s": "Al Jazeera",
+   "h": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+   "c": [
+    "gaza",
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T14:54:31+00:00",
+   "s": "Al Jazeera",
+   "h": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+   "u": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-27T13:03:18+00:00",
+   "s": "Al Jazeera",
+   "h": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T12:44:01+00:00",
+   "s": "The Guardian",
+   "h": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "u": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -1563,96 +1681,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
    "c": [
     "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-20T19:05:00+00:00",
-   "s": "DW",
-   "h": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "u": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-20T19:04:00+00:00",
-   "s": "DW",
-   "h": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-   "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-20T16:46:28+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-20T16:17:54+00:00",
-   "s": "Al Jazeera",
-   "h": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-20T15:29:13+00:00",
-   "s": "BBC World",
-   "h": "Vance calls out hecklers as he's booed at conservative conference",
-   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T15:28:15+00:00",
-   "s": "The Guardian",
-   "h": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-   "u": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-20T15:16:10+00:00",
-   "s": "Al Jazeera",
-   "h": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-   "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T14:58:40+00:00",
-   "s": "Al Jazeera",
-   "h": "Explosion near Tehran kills two in suspected assassination",
-   "u": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T13:05:44+00:00",
-   "s": "Al Jazeera",
-   "h": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-   "u": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-20T12:46:41+00:00",
-   "s": "Al Jazeera",
-   "h": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-   "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-   "c": [
-    "gaza"
    ]
   }
  ]
