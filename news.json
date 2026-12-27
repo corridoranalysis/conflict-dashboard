@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-26T21:23:22.308142+00:00",
+ "updated": "2026-12-27T04:19:14.761000+00:00",
  "items": [
+  {
+   "t": "2026-12-27T03:21:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T03:11:59+00:00",
+   "s": "Al Jazeera",
+   "h": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+   "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T02:30:37+00:00",
+   "s": "Al Jazeera",
+   "h": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-27T00:38:41+00:00",
+   "s": "BBC World",
+   "h": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "c": [
+    "irn",
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-26T21:51:28+00:00",
+   "s": "The Guardian",
+   "h": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "u": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-26T21:25:48+00:00",
+   "s": "Al Jazeera",
+   "h": "Poland and Finland report new Russian military airspace violations",
+   "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-26T20:45:16+00:00",
    "s": "BBC World",
@@ -1532,24 +1596,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
    "c": [
     "yem"
-   ]
-  },
-  {
-   "t": "2026-12-20T01:12:41+00:00",
-   "s": "Al Jazeera",
-   "h": "Why are US servicemen leaving the military?",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T00:00:26+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "c": [
-    "irn"
    ]
   }
  ]
