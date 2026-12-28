@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-27T19:26:21.283110+00:00",
+ "updated": "2026-12-28T00:34:41.900632+00:00",
  "items": [
+  {
+   "t": "2026-12-27T20:37:26+00:00",
+   "s": "Al Jazeera",
+   "h": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-27T20:34:30+00:00",
+   "s": "The Guardian",
+   "h": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+   "u": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-27T19:27:35+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
   {
    "t": "2026-12-27T18:18:58+00:00",
    "s": "The Guardian",
@@ -1634,51 +1661,6 @@
    "s": "Al Jazeera",
    "h": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-21T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T23:32:15+00:00",
-   "s": "Al Jazeera",
-   "h": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-20T20:47:08+00:00",
-   "s": "Al Jazeera",
-   "h": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-20T20:19:08+00:00",
-   "s": "Al Jazeera",
-   "h": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-20T19:32:57+00:00",
-   "s": "Al Jazeera",
-   "h": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
    "c": [
     "lbn"
    ]
