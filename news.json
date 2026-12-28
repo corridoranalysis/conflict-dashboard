@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-28T00:34:41.900632+00:00",
+ "updated": "2026-12-28T10:50:55.743518+00:00",
  "items": [
+  {
+   "t": "2026-12-28T10:15:52+00:00",
+   "s": "Al Jazeera",
+   "h": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-28T07:12:14+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli air strike interrupts live report in eastern Lebanon",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-28T06:40:12+00:00",
+   "s": "The Guardian",
+   "h": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+   "u": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-28T01:52:16+00:00",
+   "s": "Al Jazeera",
+   "h": "Three blasts rock Lebanon’s Beirut suburbs",
+   "u": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-27T23:05:52+00:00",
+   "s": "BBC World",
+   "h": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-27T20:37:26+00:00",
    "s": "Al Jazeera",
@@ -1597,70 +1642,6 @@
    "s": "Al Jazeera",
    "h": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
    "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-21T09:47:43+00:00",
-   "s": "Al Jazeera",
-   "h": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-   "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-21T09:41:29+00:00",
-   "s": "BBC World",
-   "h": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-21T06:00:26+00:00",
-   "s": "The Guardian",
-   "h": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-   "u": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-21T05:29:11+00:00",
-   "s": "BBC World",
-   "h": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-21T02:25:07+00:00",
-   "s": "Al Jazeera",
-   "h": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-21T02:00:16+00:00",
-   "s": "The Guardian",
-   "h": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "u": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "c": [
-    "irn",
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-21T00:51:23+00:00",
-   "s": "Al Jazeera",
-   "h": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
    "c": [
     "lbn"
    ]
