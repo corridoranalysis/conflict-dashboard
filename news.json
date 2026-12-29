@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-28T21:58:13.240722+00:00",
+ "updated": "2026-12-29T05:55:05.136127+00:00",
  "items": [
+  {
+   "t": "2026-12-29T05:45:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-29T05:11:42+00:00",
+   "s": "BBC World",
+   "h": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-29T02:11:39+00:00",
+   "s": "Al Jazeera",
+   "h": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-29T00:11:14+00:00",
+   "s": "Al Jazeera",
+   "h": "Morocco’s Israel ties face public opposition over Gaza war",
+   "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-28T23:34:13+00:00",
+   "s": "Al Jazeera",
+   "h": "British couple imprisoned in Iran plead for international help",
+   "u": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-28T23:01:08+00:00",
+   "s": "Al Jazeera",
+   "h": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-28T21:59:32+00:00",
+   "s": "Al Jazeera",
+   "h": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
   {
    "t": "2026-12-28T20:23:58+00:00",
    "s": "Al Jazeera",
@@ -13,7 +76,7 @@
   {
    "t": "2026-12-28T20:02:43+00:00",
    "s": "The Guardian",
-   "h": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+   "h": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
    "u": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
    "c": [
     "irn"
@@ -1544,60 +1607,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-22T02:17:27+00:00",
-   "s": "Al Jazeera",
-   "h": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-   "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-22T00:20:07+00:00",
-   "s": "Al Jazeera",
-   "h": "Sirens sound as Kuwait comes under Iranian attack",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-22T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-21T23:38:01+00:00",
-   "s": "Al Jazeera",
-   "h": "Iraq condemns drone strike amid suspicion of assassination",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-21T23:35:31+00:00",
-   "s": "Al Jazeera",
-   "h": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-   "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-21T22:44:35+00:00",
-   "s": "BBC World",
-   "h": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "gaza"
    ]
   }
  ]
