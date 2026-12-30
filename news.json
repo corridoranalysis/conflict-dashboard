@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-30T04:56:56.053722+00:00",
+ "updated": "2026-12-30T13:40:16.337902+00:00",
  "items": [
+  {
+   "t": "2026-12-30T13:14:06+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T13:02:34+00:00",
+   "s": "BBC World",
+   "h": "A Ukrainian's double life as a stage director and air defence volunteer",
+   "u": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T12:12:35+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+   "u": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T11:28:25+00:00",
+   "s": "Al Jazeera",
+   "h": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "u": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+   "c": [
+    "irn",
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-30T10:28:38+00:00",
+   "s": "BBC World",
+   "h": "Co-pilot who survived Nigeria plane crash dies in hospital",
+   "u": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2026-12-30T09:10:03+00:00",
+   "s": "Al Jazeera",
+   "h": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T08:56:02+00:00",
+   "s": "Al Jazeera",
+   "h": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+   "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
   {
    "t": "2026-12-30T04:05:12+00:00",
    "s": "Al Jazeera",
@@ -117,6 +181,16 @@
    "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
    "c": [
     "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-29T12:00:00+00:00",
+   "s": "UN News",
+   "h": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+   "c": [
+    "gaza",
+    "yem"
    ]
   },
   {
@@ -1416,70 +1490,6 @@
    "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
    "c": [
     "drc"
-   ]
-  },
-  {
-   "t": "2026-12-23T13:17:00+00:00",
-   "s": "DW",
-   "h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T12:38:02+00:00",
-   "s": "The Guardian",
-   "h": "Outcry as Mexican vampire author charged with inciting real-life murder",
-   "u": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-   "c": [
-    "mex"
-   ]
-  },
-  {
-   "t": "2026-12-23T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-23T12:00:00+00:00",
-   "s": "UN News",
-   "h": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-   "c": [
-    "ukr",
-    "hti"
-   ]
-  },
-  {
-   "t": "2026-12-23T08:33:21+00:00",
-   "s": "Al Jazeera",
-   "h": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-   "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-23T07:55:25+00:00",
-   "s": "Al Jazeera",
-   "h": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T05:14:58+00:00",
-   "s": "Al Jazeera",
-   "h": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-   "u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-   "c": [
-    "ukr"
    ]
   }
  ]
