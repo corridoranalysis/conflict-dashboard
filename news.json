@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-30T13:40:16.337902+00:00",
+ "updated": "2026-12-30T21:03:04.772276+00:00",
  "items": [
   {
-   "t": "2026-12-30T13:14:06+00:00",
+   "t": "2026-12-30T20:41:40+00:00",
+   "s": "Al Jazeera",
+   "h": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-30T20:40:36+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-30T20:26:15+00:00",
+   "s": "Al Jazeera",
+   "h": "New Ukraine peace talks possible in January, Kremlin says",
+   "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T19:08:05+00:00",
+   "s": "Al Jazeera",
+   "h": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+   "u": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-30T18:33:47+00:00",
+   "s": "BBC World",
+   "h": "Ukrainians hope for respite ahead of new year ceasefire",
+   "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T17:46:28+00:00",
    "s": "BBC World",
    "h": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
@@ -11,21 +56,58 @@
    ]
   },
   {
+   "t": "2026-12-30T16:04:00+00:00",
+   "s": "DW",
+   "h": "Emirati business women hit new record in 2026 ― despite gender bias",
+   "u": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-30T16:02:46+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "u": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T15:56:32+00:00",
+   "s": "Al Jazeera",
+   "h": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "u": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+   "c": [
+    "irn",
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-30T15:31:35+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
    "t": "2026-12-30T13:02:34+00:00",
    "s": "BBC World",
-   "h": "A Ukrainian's double life as a stage director and air defence volunteer",
+   "h": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
    "u": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
    ]
   },
   {
-   "t": "2026-12-30T12:12:35+00:00",
-   "s": "The Guardian",
-   "h": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-   "u": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "t": "2026-12-30T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169090",
    "c": [
-    "ukr"
+    "drc"
    ]
   },
   {
@@ -1373,123 +1455,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T20:45:07+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T20:42:49+00:00",
-   "s": "Al Jazeera",
-   "h": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-   "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T20:29:35+00:00",
-   "s": "Al Jazeera",
-   "h": "Is Iran’s influence in the Middle East waning?",
-   "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T20:01:07+00:00",
-   "s": "Al Jazeera",
-   "h": "‘Toyflation’ hits Christmas gift prices in US",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T18:43:15+00:00",
-   "s": "BBC World",
-   "h": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T17:21:09+00:00",
-   "s": "The Guardian",
-   "h": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-   "u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T16:12:28+00:00",
-   "s": "The Guardian",
-   "h": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-   "u": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-23T15:43:05+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran’s strategy for a wider war and building economic resilience",
-   "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T15:03:08+00:00",
-   "s": "Al Jazeera",
-   "h": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T14:22:17+00:00",
-   "s": "The Guardian",
-   "h": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-23T14:15:00+00:00",
-   "s": "DW",
-   "h": "Pakistan's mineral ambitions hampered by division, violence",
-   "u": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "pak"
-   ]
-  },
-  {
-   "t": "2026-12-23T14:08:12+00:00",
-   "s": "BBC World",
-   "h": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "u": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-23T13:41:00+00:00",
-   "s": "DW",
-   "h": "DR Congo: Fighting threatens efforts to contain Ebola",
-   "u": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
-   "c": [
-    "drc"
    ]
   }
  ]
