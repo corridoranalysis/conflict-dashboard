@@ -1,8 +1,71 @@
 {
- "updated": "2026-12-31T04:59:24.416253+00:00",
+ "updated": "2026-12-31T13:53:27.328300+00:00",
  "items": [
   {
-   "t": "2026-12-31T04:03:45+00:00",
+   "t": "2026-12-31T13:13:28+00:00",
+   "s": "The Guardian",
+   "h": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "u": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T12:59:41+00:00",
+   "s": "Al Jazeera",
+   "h": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "u": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-31T12:33:17+00:00",
+   "s": "BBC World",
+   "h": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T12:29:02+00:00",
+   "s": "Al Jazeera",
+   "h": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+   "u": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-31T11:56:18+00:00",
+   "s": "The Guardian",
+   "h": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+   "u": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T11:43:09+00:00",
+   "s": "The Guardian",
+   "h": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T11:25:36+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T10:52:37+00:00",
    "s": "BBC World",
    "h": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
    "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
@@ -11,12 +74,48 @@
    ]
   },
   {
-   "t": "2026-12-31T02:29:02+00:00",
-   "s": "The Guardian",
-   "h": "Trump reportedly mulling new attacks on Iran",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "t": "2026-12-31T10:37:01+00:00",
+   "s": "Al Jazeera",
+   "h": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T09:51:41+00:00",
+   "s": "Al Jazeera",
+   "h": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-31T08:39:21+00:00",
+   "s": "Al Jazeera",
+   "h": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
    "c": [
     "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T08:06:57+00:00",
+   "s": "Al Jazeera",
+   "h": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T05:00:43+00:00",
+   "s": "The Guardian",
+   "h": "Chinese engines are powering new wave of Russian drones, experts say",
+   "u": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+   "c": [
+    "ukr"
    ]
   },
   {
@@ -90,15 +189,6 @@
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
    "c": [
     "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-30T21:03:27+00:00",
-   "s": "BBC World",
-   "h": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1408,87 +1498,6 @@
    "s": "The Guardian",
    "h": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
    "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T12:52:12+00:00",
-   "s": "BBC World",
-   "h": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T12:22:55+00:00",
-   "s": "BBC World",
-   "h": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "u": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T12:00:00+00:00",
-   "s": "UN News",
-   "h": "War-torn Sudan launches polio vaccine drive in 12 states",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-24T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Making Christmas miracles possible in Ukraine’s frontline communities",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T08:44:03+00:00",
-   "s": "BBC World",
-   "h": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T08:25:13+00:00",
-   "s": "Al Jazeera",
-   "h": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-   "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T06:46:27+00:00",
-   "s": "Al Jazeera",
-   "h": "Why I find little comfort in the Christmas truce in Ukraine",
-   "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T05:45:04+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T05:02:56+00:00",
-   "s": "The Guardian",
-   "h": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "u": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
    "c": [
     "ukr"
    ]
