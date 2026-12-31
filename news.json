@@ -1,8 +1,91 @@
 {
- "updated": "2026-12-31T13:53:27.328300+00:00",
+ "updated": "2026-12-31T21:11:53.551928+00:00",
  "items": [
   {
-   "t": "2026-12-31T13:13:28+00:00",
+   "t": "2026-12-31T20:46:16+00:00",
+   "s": "Al Jazeera",
+   "h": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "c": [
+    "pak"
+   ]
+  },
+  {
+   "t": "2026-12-31T20:34:16+00:00",
+   "s": "Al Jazeera",
+   "h": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+   "c": [
+    "col"
+   ]
+  },
+  {
+   "t": "2026-12-31T20:15:31+00:00",
+   "s": "BBC World",
+   "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T19:24:50+00:00",
+   "s": "Al Jazeera",
+   "h": "Could the war in Sudan spread beyond its borders?",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T17:06:28+00:00",
+   "s": "Al Jazeera",
+   "h": "2026 in review: Wars, elections and the year’s biggest stories",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+   "c": [
+    "ukr",
+    "irn",
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-31T17:05:15+00:00",
+   "s": "The Guardian",
+   "h": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T16:12:15+00:00",
+   "s": "Al Jazeera",
+   "h": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T16:05:31+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T16:03:24+00:00",
+   "s": "Al Jazeera",
+   "h": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T15:55:50+00:00",
    "s": "The Guardian",
    "h": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
    "u": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
@@ -38,6 +121,24 @@
    ]
   },
   {
+   "t": "2026-12-31T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Gaza and West Bank: Palestinians still facing death and violence",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2026-12-31T12:00:00+00:00",
+   "s": "UN News",
+   "h": "Gaza farmers slowly return to damaged fields",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
    "t": "2026-12-31T11:56:18+00:00",
    "s": "The Guardian",
    "h": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
@@ -53,15 +154,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-31T11:25:36+00:00",
-   "s": "BBC World",
-   "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1428,78 +1520,6 @@
    "u": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
    "c": [
     "drc"
-   ]
-  },
-  {
-   "t": "2026-12-24T20:56:02+00:00",
-   "s": "BBC World",
-   "h": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T19:53:56+00:00",
-   "s": "BBC World",
-   "h": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T19:36:19+00:00",
-   "s": "Al Jazeera",
-   "h": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "c": [
-    "lbn"
-   ]
-  },
-  {
-   "t": "2026-12-24T18:01:52+00:00",
-   "s": "Al Jazeera",
-   "h": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-   "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-24T17:38:04+00:00",
-   "s": "Al Jazeera",
-   "h": "Yemen’s children take on the burden of feeding families as war rages",
-   "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-24T17:14:35+00:00",
-   "s": "BBC World",
-   "h": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T14:36:36+00:00",
-   "s": "Al Jazeera",
-   "h": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-   "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T14:06:53+00:00",
-   "s": "The Guardian",
-   "h": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-   "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "c": [
-    "ukr"
    ]
   }
  ]
