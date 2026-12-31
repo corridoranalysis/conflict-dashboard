@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-30T21:03:04.772276+00:00",
+ "updated": "2026-12-31T04:59:24.416253+00:00",
  "items": [
+  {
+   "t": "2026-12-31T04:03:45+00:00",
+   "s": "BBC World",
+   "h": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T02:29:02+00:00",
+   "s": "The Guardian",
+   "h": "Trump reportedly mulling new attacks on Iran",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T02:25:41+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:45:45+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+   "c": [
+    "lbn"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:40:46+00:00",
+   "s": "Al Jazeera",
+   "h": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:06:23+00:00",
+   "s": "Al Jazeera",
+   "h": "Why does Gadarif matter in Sudan’s war?",
+   "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-30T23:18:16+00:00",
+   "s": "The Guardian",
+   "h": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+   "u": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-30T22:30:00+00:00",
+   "s": "The Guardian",
+   "h": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "u": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "c": [
+    "irn",
+    "yem"
+   ]
+  },
+  {
+   "t": "2026-12-30T21:48:32+00:00",
+   "s": "Al Jazeera",
+   "h": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-30T21:03:27+00:00",
+   "s": "BBC World",
+   "h": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "ukr"
+   ]
+  },
   {
    "t": "2026-12-30T20:41:40+00:00",
    "s": "Al Jazeera",
@@ -62,15 +162,6 @@
    "u": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
    "c": [
     "irn"
-   ]
-  },
-  {
-   "t": "2026-12-30T16:02:46+00:00",
-   "s": "The Guardian",
-   "h": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-   "u": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "c": [
-    "ukr"
    ]
   },
   {
@@ -1398,61 +1489,6 @@
    "s": "The Guardian",
    "h": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
    "u": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T04:36:40+00:00",
-   "s": "Al Jazeera",
-   "h": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-24T02:10:17+00:00",
-   "s": "Al Jazeera",
-   "h": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-   "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-24T01:12:41+00:00",
-   "s": "Al Jazeera",
-   "h": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "c": [
-    "som"
-   ]
-  },
-  {
-   "t": "2026-12-24T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "c": [
-    "irn",
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-23T23:37:15+00:00",
-   "s": "Al Jazeera",
-   "h": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "c": [
-    "mmr"
-   ]
-  },
-  {
-   "t": "2026-12-23T23:23:27+00:00",
-   "s": "Al Jazeera",
-   "h": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
    "c": [
     "ukr"
    ]
