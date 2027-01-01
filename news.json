@@ -1,6 +1,123 @@
 {
- "updated": "2027-01-01T05:22:30.446434+00:00",
+ "updated": "2027-01-01T14:29:45.642964+00:00",
  "items": [
+  {
+   "t": "2027-01-01T13:54:17+00:00",
+   "s": "Al Jazeera",
+   "h": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T13:26:36+00:00",
+   "s": "The Guardian",
+   "h": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "u": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2027-01-01T13:20:02+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran to host meeting with five regional countries: Why it matters",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2027-01-01T12:54:02+00:00",
+   "s": "Al Jazeera",
+   "h": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T12:52:59+00:00",
+   "s": "Al Jazeera",
+   "h": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "u": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2027-01-01T11:59:41+00:00",
+   "s": "Al Jazeera",
+   "h": "Ethiopia’s elusive quest for regional hegemony",
+   "u": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2027-01-01T11:15:34+00:00",
+   "s": "Al Jazeera",
+   "h": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2027-01-01T11:03:29+00:00",
+   "s": "BBC World",
+   "h": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T10:45:20+00:00",
+   "s": "The Guardian",
+   "h": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2027-01-01T10:43:59+00:00",
+   "s": "Al Jazeera",
+   "h": "Ukraine reports six civilians killed during new year truce with Russia",
+   "u": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2027-01-01T08:36:29+00:00",
+   "s": "Al Jazeera",
+   "h": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
+   "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T08:07:19+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran to host foreign ministers of five nations for regional security talks",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2027-01-01T06:13:43+00:00",
+   "s": "BBC World",
+   "h": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "irn"
+   ]
+  },
   {
    "t": "2027-01-01T02:45:44+00:00",
    "s": "Al Jazeera",
@@ -1429,114 +1546,6 @@
    "c": [
     "ukr",
     "gaza",
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-25T13:23:27+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia says ceasefire holding as both sides report thousands of violations",
-   "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T13:03:48+00:00",
-   "s": "BBC World",
-   "h": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T12:05:58+00:00",
-   "s": "Al Jazeera",
-   "h": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-   "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-25T12:05:27+00:00",
-   "s": "Al Jazeera",
-   "h": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-25T12:00:00+00:00",
-   "s": "UN News",
-   "h": "Yemen: Women forced into roadside births amid funding cuts",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-25T11:32:57+00:00",
-   "s": "Al Jazeera",
-   "h": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-25T10:04:12+00:00",
-   "s": "Al Jazeera",
-   "h": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "c": [
-    "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-25T09:54:06+00:00",
-   "s": "Al Jazeera",
-   "h": "Israel finds its military most likely killed captive soldier in Gaza",
-   "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-25T07:26:31+00:00",
-   "s": "Al Jazeera",
-   "h": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T06:47:54+00:00",
-   "s": "Al Jazeera",
-   "h": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-25T05:47:58+00:00",
-   "s": "Al Jazeera",
-   "h": "A Ukrainian soldier prays for peace on Christmas",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T05:28:55+00:00",
-   "s": "Al Jazeera",
-   "h": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "c": [
     "sdn"
    ]
   }
