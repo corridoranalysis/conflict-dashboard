@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01T14:29:45.642964+00:00",
+ "updated": "2027-01-01T21:34:50.787291+00:00",
  "items": [
+  {
+   "t": "2027-01-01T20:52:08+00:00",
+   "s": "BBC World",
+   "h": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2027-01-01T20:35:00+00:00",
+   "s": "The Guardian",
+   "h": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "u": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2027-01-01T20:09:27+00:00",
+   "s": "BBC World",
+   "h": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T19:59:05+00:00",
+   "s": "Al Jazeera",
+   "h": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2027-01-01T18:19:04+00:00",
+   "s": "Al Jazeera",
+   "h": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "c": [
+    "yem"
+   ]
+  },
+  {
+   "t": "2027-01-01T15:56:35+00:00",
+   "s": "The Guardian",
+   "h": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "u": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T15:49:49+00:00",
+   "s": "The Guardian",
+   "h": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2027-01-01T15:14:24+00:00",
+   "s": "Al Jazeera",
+   "h": "Tens of thousands rally in Istanbul in support of Palestine",
+   "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
   {
    "t": "2027-01-01T13:54:17+00:00",
    "s": "Al Jazeera",
@@ -62,24 +134,6 @@
    "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
    "c": [
     "sdn"
-   ]
-  },
-  {
-   "t": "2027-01-01T11:03:29+00:00",
-   "s": "BBC World",
-   "h": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2027-01-01T10:45:20+00:00",
-   "s": "The Guardian",
-   "h": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-   "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-   "c": [
-    "drc"
    ]
   },
   {
@@ -1482,71 +1536,6 @@
    "u": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "c": [
     "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T20:18:38+00:00",
-   "s": "Al Jazeera",
-   "h": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T20:12:52+00:00",
-   "s": "Al Jazeera",
-   "h": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-25T19:15:44+00:00",
-   "s": "Al Jazeera",
-   "h": "Israeli strikes leave widespread destruction across Gaza",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "c": [
-    "gaza"
-   ]
-  },
-  {
-   "t": "2026-12-25T18:18:20+00:00",
-   "s": "Al Jazeera",
-   "h": "How is Iran exporting oil despite the US naval blockade?",
-   "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-25T17:57:12+00:00",
-   "s": "Al Jazeera",
-   "h": "Stampede at Nigeria Christmas charity event kills 19",
-   "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-   "c": [
-    "nga"
-   ]
-  },
-  {
-   "t": "2026-12-25T17:51:58+00:00",
-   "s": "Al Jazeera",
-   "h": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-   "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "c": [
-    "yem"
-   ]
-  },
-  {
-   "t": "2026-12-25T14:57:53+00:00",
-   "s": "The Guardian",
-   "h": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-   "u": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-   "c": [
-    "ukr",
-    "gaza",
-    "sdn"
    ]
   }
  ]
