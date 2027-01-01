@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-31T21:11:53.551928+00:00",
+ "updated": "2027-01-01T05:22:30.446434+00:00",
  "items": [
+  {
+   "t": "2027-01-01T02:45:44+00:00",
+   "s": "Al Jazeera",
+   "h": "Gaza families live in dire conditions as world ushers in New Year",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "c": [
+    "gaza"
+   ]
+  },
+  {
+   "t": "2027-01-01T01:34:18+00:00",
+   "s": "Al Jazeera",
+   "h": "Nigeria recalls UN ambassador over Cuba remarks",
+   "u": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "c": [
+    "nga"
+   ]
+  },
+  {
+   "t": "2027-01-01T01:05:39+00:00",
+   "s": "Al Jazeera",
+   "h": "European leaders address war, economic challenges in New Year messages",
+   "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2027-01-01T00:16:17+00:00",
+   "s": "Al Jazeera",
+   "h": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2027-01-01T00:00:00+00:00",
+   "s": "Al Jazeera",
+   "h": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+   "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "c": [
+    "irn"
+   ]
+  },
+  {
+   "t": "2026-12-31T23:45:46+00:00",
+   "s": "Al Jazeera",
+   "h": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "u": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "c": [
+    "drc"
+   ]
+  },
+  {
+   "t": "2026-12-31T22:45:18+00:00",
+   "s": "The Guardian",
+   "h": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "u": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "c": [
+    "ukr"
+   ]
+  },
+  {
+   "t": "2026-12-31T21:17:56+00:00",
+   "s": "Al Jazeera",
+   "h": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "c": [
+    "sdn"
+   ]
+  },
+  {
+   "t": "2026-12-31T21:01:00+00:00",
+   "s": "DW",
+   "h": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+   "c": [
+    "pak"
+   ]
+  },
   {
    "t": "2026-12-31T20:46:16+00:00",
    "s": "Al Jazeera",
@@ -22,7 +103,7 @@
   {
    "t": "2026-12-31T20:15:31+00:00",
    "s": "BBC World",
-   "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "h": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
    "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "c": [
     "ukr"
@@ -80,15 +161,6 @@
    "s": "Al Jazeera",
    "h": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-31T15:55:50+00:00",
-   "s": "The Guardian",
-   "h": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "u": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
    "c": [
     "ukr"
    ]
@@ -1466,60 +1538,6 @@
    "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
    "c": [
     "sdn"
-   ]
-  },
-  {
-   "t": "2026-12-25T03:58:01+00:00",
-   "s": "Al Jazeera",
-   "h": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T03:45:37+00:00",
-   "s": "Al Jazeera",
-   "h": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-25T03:31:33+00:00",
-   "s": "Al Jazeera",
-   "h": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "u": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-   "c": [
-    "drc"
-   ]
-  },
-  {
-   "t": "2026-12-25T02:59:32+00:00",
-   "s": "The Guardian",
-   "h": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-   "u": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "c": [
-    "ukr"
-   ]
-  },
-  {
-   "t": "2026-12-25T00:00:00+00:00",
-   "s": "Al Jazeera",
-   "h": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "c": [
-    "irn"
-   ]
-  },
-  {
-   "t": "2026-12-24T23:14:26+00:00",
-   "s": "BBC World",
-   "h": "DR Congo floods kill at least 115 in Kinshasa",
-   "u": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "c": [
-    "drc"
    ]
   }
  ]
